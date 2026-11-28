@@ -452,6 +452,7 @@ Tools to see what is happening on the mesh.
 - [Boston MeshCore MQTT dashboard](https://mcmqttdashboard.bostonme.sh/) - Live MQTT node presence and traffic metrics.
 - [EU Meshcore Analyzer](https://meshcore-analyzer.eu/) - Live visual map of European MeshCore LoRa network traffic.
 - [KernWi-Fi live telemetry](https://meshcore.kernwifi.com.au/live) - South Australian live activity feed.
+- [MeshCore Analyzer (BR)](https://meshcore.com.br/corescope/) - Portuguese-translated CoreScope instance for the Brazilian network, with live packet map and node tracking.
 - [MeshCore Analyzer (CZ)](https://analyzer.meshcore.cz/) - Czech instance with live packet visualisation, node tracking and route analysis.
 - [MeshCore Analyzer (letsmesh)](https://analyzer.letsmesh.net/) - Node connectivity, packet analysis and mesh health metrics.
 - [MeshCore Observers](https://meshcore.observer) - Directory of public collectors, reporters and analyzers.
@@ -548,8 +549,9 @@ Tools to see what is happening on the mesh.
 
 ### Brazil
 
+- [MeshCore Brasil](https://meshcore.com.br/) - Official Brazilian community site with tools and a repeater directory.
+- [MeshCore Brasil Telegram group](https://t.me/meshcorebrasil) - Official Brazilian community chat.
 - [Mesh Sorocaba](https://www.meshsorocaba.org/) - Portuguese-language guides and community.
-- [MeshCore Brasil Telegram group](https://t.me/meshcorebrasil) - Brazilian community chat.
 
 ### Bulgaria
 
