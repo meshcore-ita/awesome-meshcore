@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Observers",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Directory of public collectors, reporters and analyzers.",
+  "website_url": "https://meshcore.observer"
+}

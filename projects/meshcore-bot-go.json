@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-bot (Go)",
+  "category": "Integrations and Bots",
+  "description": "Lightweight bot in Go.",
+  "repo_url": "https://github.com/meshcore-go/meshcore-bot"
+}

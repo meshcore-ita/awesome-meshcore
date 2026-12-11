@@ -1,0 +1,7 @@
+{
+  "name": "TapTap Firmware",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Tracker firmware with canned messages, Morse entry and audible alerts.",
+  "repo_url": "https://github.com/mtoolstec/TapTapFW"
+}

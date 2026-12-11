@@ -1,0 +1,7 @@
+{
+  "name": "Meshcore-Wardrive-Android",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Flutter wardriving app for mapping coverage.",
+  "repo_url": "https://github.com/mintylinux/Meshcore-Wardrive-Android"
+}

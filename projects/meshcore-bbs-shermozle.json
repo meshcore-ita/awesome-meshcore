@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-bbs",
+  "category": "Integrations and Bots",
+  "description": "BBS accessible via direct messages.",
+  "repo_url": "https://github.com/shermozle/meshcore-bbs"
+}

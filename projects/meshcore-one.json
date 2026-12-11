@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore One",
+  "category": "Clients",
+  "subcategory": "iOS and Apple",
+  "description": "Native Swift client for iOS, iPadOS and macOS.",
+  "repo_url": "https://github.com/Avi0n/MeshCoreOne"
+}

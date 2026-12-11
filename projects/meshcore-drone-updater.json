@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Drone Updater",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Raspberry Pi service for drive-by or drone-assisted DFU updates of unreachable nodes.",
+  "repo_url": "https://github.com/lucidnx/meshcore-drone-updater"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-web (aXistem)",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Docker-ready browser build of the companion app over BLE or USB.",
+  "repo_url": "https://github.com/aXistem-dev/meshcore-web"
+}

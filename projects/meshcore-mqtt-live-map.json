@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore MQTT Live Map",
+  "category": "Self-Hosted Dashboards",
+  "description": "Real-time traffic map with coverage, heat and line-of-sight views.",
+  "repo_url": "https://github.com/yellowcooln/meshcore-mqtt-live-map"
+}

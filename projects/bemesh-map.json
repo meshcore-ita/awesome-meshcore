@@ -1,0 +1,7 @@
+{
+  "name": "#BEmesh map",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Maps",
+  "description": "Belgian map with network stats and a configurator.",
+  "website_url": "https://meshmap.radio-actief.be/"
+}

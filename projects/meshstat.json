@@ -1,0 +1,7 @@
+{
+  "name": "MeshStat",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Live packet visualisation, node tracking, channel decryption and route analysis.",
+  "website_url": "https://meshstat.com/"
+}

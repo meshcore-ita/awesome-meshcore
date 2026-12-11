@@ -1,0 +1,7 @@
+{
+  "name": "Drone MeshCore Updater",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Zephyr firmware for Seeed XIAO boards that carries firmware bundles to unreachable repeaters by drone or on foot and flashes them over BLE DFU, with a PWA web client.",
+  "repo_url": "https://github.com/recrof/drone_meshcore_updater"
+}

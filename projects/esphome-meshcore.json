@@ -1,0 +1,6 @@
+{
+  "name": "ESPHome MeshCore",
+  "category": "Integrations and Bots",
+  "description": "ESPHome component turning XIAO nRF52840 boards into managed MeshCore sensor nodes.",
+  "repo_url": "https://github.com/netmilk/esphome-meshcore"
+}

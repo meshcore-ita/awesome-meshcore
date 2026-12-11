@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore SAR",
+  "category": "Clients",
+  "subcategory": "Cross-Platform",
+  "description": "Offline-first search and rescue app with low-bandwidth voice, images and team tracking.",
+  "repo_url": "https://github.com/dz0ny/meshcore-sar"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Fennek",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "T-Deck Pro firmware adding music, audiobooks and eBooks alongside mesh chat.",
+  "repo_url": "https://github.com/danst0/fennek"
+}

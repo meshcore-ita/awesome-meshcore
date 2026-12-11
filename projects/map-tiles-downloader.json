@@ -1,0 +1,6 @@
+{
+  "name": "Map Tiles Downloader",
+  "category": "Utilities",
+  "description": "Terminal utility for downloading offline OpenStreetMap tiles for mesh apps.",
+  "repo_url": "https://github.com/tekk/map-tiles-downloader"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-webui",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Web UI for managing devices and chatting on the mesh.",
+  "repo_url": "https://github.com/adradr/meshcore-webui"
+}

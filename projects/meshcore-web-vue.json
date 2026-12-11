@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-web (Vue)",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Early Vue web client, superseded by the official app.",
+  "repo_url": "https://github.com/liamcottle/meshcore-web"
+}

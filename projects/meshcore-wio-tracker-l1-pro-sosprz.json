@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Wio Tracker L1 Pro (sosprz)",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "On-device companion UI for the Seeed Wio Tracker L1 Pro.",
+  "repo_url": "https://github.com/sosprz/Meshcore-Wio-Tracker-L1-Pro"
+}

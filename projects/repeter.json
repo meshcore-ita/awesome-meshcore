@@ -1,0 +1,7 @@
+{
+  "name": "RePeter",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "Bremen repeater board with Gerbers, schematics, BOM and STEP model.",
+  "repo_url": "https://github.com/robrec/MeshCoreRepeater-RePeter"
+}

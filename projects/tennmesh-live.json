@@ -1,0 +1,7 @@
+{
+  "name": "TennMesh Live",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Tennessee telemetry with RF link analysis and routing loop detection.",
+  "website_url": "https://live.tennmesh.com/"
+}

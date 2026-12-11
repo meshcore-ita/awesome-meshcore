@@ -1,0 +1,7 @@
+{
+  "name": "mcIRC",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "IRC-style desktop client with multiple nodes, bots, addons and a firmware builder.",
+  "repo_url": "https://github.com/bclml/mcIRC"
+}

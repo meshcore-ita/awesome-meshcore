@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Insights",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Desktop dashboard with live maps, telemetry analysis and remote node management.",
+  "repo_url": "https://github.com/BomBefok/MeshcoreInsights"
+}

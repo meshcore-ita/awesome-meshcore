@@ -1,0 +1,7 @@
+{
+  "name": "meshrf.net",
+  "category": "Maps and Diagnostics",
+  "subcategory": "RF Planning",
+  "description": "RF propagation and link analysis tool for LoRa mesh networks.",
+  "website_url": "https://meshrf.net/"
+}

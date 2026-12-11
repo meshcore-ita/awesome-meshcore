@@ -1,0 +1,7 @@
+{
+  "name": "Saitama",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Standalone firmware for the LilyGo T-Deck and T-Deck Plus.",
+  "repo_url": "https://github.com/868meshbot/Saitama"
+}

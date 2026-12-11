@@ -1,0 +1,6 @@
+{
+  "name": "Spectra",
+  "category": "Integrations and Bots",
+  "description": "Rust bridge from MeshCore or Meshtastic radios to the Veilid DHT.",
+  "repo_url": "https://forge.hackers.town/Wrewdison/Spectra"
+}

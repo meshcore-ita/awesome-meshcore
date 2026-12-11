@@ -1,0 +1,7 @@
+{
+  "name": "MeshCoreNG",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Dutch fork focused on smarter repeaters for larger, busier meshes.",
+  "repo_url": "https://github.com/MichTronics/MeshCoreNG"
+}

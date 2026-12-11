@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Cardputer-ADV",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Fork for the M5Stack Cardputer Adv with the Cap LoRa-1262 module.",
+  "repo_url": "https://github.com/MultiMote/meshcore-cardputer-adv"
+}

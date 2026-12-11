@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore SAME EAS Alerter",
+  "category": "Integrations and Bots",
+  "description": "Forwards SAME emergency alert broadcasts onto the mesh.",
+  "repo_url": "https://github.com/Mambo430/MeshCore-SAME-EAS-Alerter"
+}

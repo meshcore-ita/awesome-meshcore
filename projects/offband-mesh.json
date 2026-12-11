@@ -1,0 +1,7 @@
+{
+  "name": "Offband Mesh",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Cross-role firmware enhancements and optimisation.",
+  "repo_url": "https://github.com/OffbandMesh/meshcore-firmware"
+}

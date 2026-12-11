@@ -1,0 +1,6 @@
+{
+  "name": "pyMC Console",
+  "category": "Self-Hosted Dashboards",
+  "description": "Web dashboard for openHop Repeater with RF statistics and terrain mapping.",
+  "repo_url": "https://github.com/Treehouse-00/pymc_console-dist"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "meshcore-bin (AUR)",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Arch Linux package of the official app.",
+  "website_url": "https://aur.archlinux.org/packages/meshcore-bin",
+  "closed_source": true
+}

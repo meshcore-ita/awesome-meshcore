@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-card",
+  "category": "Integrations and Bots",
+  "description": "Home Assistant Lovelace cards for hub, node, contact and channel statistics.",
+  "repo_url": "https://github.com/jpettitt/meshcore-card"
+}

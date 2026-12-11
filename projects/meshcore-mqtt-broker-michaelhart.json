@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-mqtt-broker (michaelhart)",
+  "category": "Integrations and Bots",
+  "description": "WebSocket MQTT broker authenticating clients with MeshCore public keys.",
+  "repo_url": "https://github.com/michaelhart/meshcore-mqtt-broker"
+}

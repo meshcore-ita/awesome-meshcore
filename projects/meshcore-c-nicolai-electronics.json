@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-c (Nicolai-Electronics)",
+  "category": "Libraries and SDKs",
+  "description": "Dependency-free MeshCore protocol implementation in C for ESP-IDF projects.",
+  "repo_url": "https://github.com/Nicolai-Electronics/meshcore-c"
+}

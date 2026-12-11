@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-decoder-py",
+  "category": "Packet Analysis",
+  "description": "Python packet decoder.",
+  "repo_url": "https://github.com/chrisdavis2110/meshcore-decoder-py"
+}

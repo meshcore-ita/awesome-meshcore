@@ -1,0 +1,8 @@
+{
+  "name": "MeshMapper",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Android coverage mapping and wardriving app.",
+  "website_url": "https://play.google.com/store/apps/details?id=net.meshmapper.app",
+  "closed_source": true
+}

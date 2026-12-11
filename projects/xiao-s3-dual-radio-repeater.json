@@ -1,0 +1,7 @@
+{
+  "name": "XIAO S3 Dual-Radio Repeater",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "Two-radio summit repeater with assembly guide and field test reports.",
+  "repo_url": "https://github.com/bouyous/meshcore-xiao-s3-dual-radio-repeater"
+}

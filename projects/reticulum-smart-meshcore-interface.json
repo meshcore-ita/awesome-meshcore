@@ -1,0 +1,6 @@
+{
+  "name": "Reticulum Smart MeshCore Interface",
+  "category": "Integrations and Bots",
+  "description": "Runs Reticulum LXMF and NomadNet over MeshCore repeaters without flooding the mesh.",
+  "repo_url": "https://github.com/afit21/Reticulum-Smart-MeshCore-Interface"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-mqtt",
+  "category": "Integrations and Bots",
+  "description": "MQTT bridge over serial, BLE or TCP with TLS support.",
+  "repo_url": "https://github.com/ipnet-mesh/meshcore-mqtt"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MeshLog",
+  "category": "Self-Hosted Dashboards",
+  "description": "PHP/MySQL web dashboard for the companion MeshCore logger firmware.",
+  "repo_url": "https://github.com/Anrijs/MeshLog"
+}

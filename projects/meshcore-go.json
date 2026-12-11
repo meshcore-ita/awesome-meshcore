@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-go",
+  "category": "Libraries and SDKs",
+  "description": "Pure Go protocol implementation.",
+  "repo_url": "https://github.com/meshcore-go/meshcore-go"
+}

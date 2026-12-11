@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore SPECTER for DX-LR30",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Native C++ flood repeater firmware for the cheap STM32F103 + SX1262 DX-LR30 board.",
+  "repo_url": "https://github.com/MaliosDark/meshcore-specter-dx-lr30"
+}

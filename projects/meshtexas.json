@@ -1,0 +1,7 @@
+{
+  "name": "MeshTexas",
+  "category": "Communities",
+  "subcategory": "United States",
+  "description": "Statewide Texas network with a shared MQTT broker.",
+  "website_url": "https://meshtexas.org/"
+}

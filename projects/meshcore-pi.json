@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-pi",
+  "category": "Libraries and SDKs",
+  "description": "Python protocol implementation for Raspberry Pi and other Linux hosts.",
+  "repo_url": "https://github.com/brianwiddas/meshcore-pi"
+}

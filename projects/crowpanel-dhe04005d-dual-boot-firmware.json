@@ -1,0 +1,7 @@
+{
+  "name": "CrowPanel DHE04005D Dual-Boot Firmware",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Dual-boot MeshCore/Meshtastic firmware for the CrowPanel ESP32-P4 touch device.",
+  "repo_url": "https://github.com/kgiannadakis/CrowPanel-DHE04005D"
+}

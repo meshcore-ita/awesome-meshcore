@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-discord-relay",
+  "category": "Integrations and Bots",
+  "description": "Relays MQTT traffic into Discord channels.",
+  "repo_url": "https://github.com/yellowcooln/meshcore-discord-relay"
+}

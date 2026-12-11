@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore MQTT Bridge (agessaman fork)",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Onboard WiFi, NTP and JWT-authenticated MQTT packet-logging firmware, no Raspberry Pi required.",
+  "repo_url": "https://github.com/agessaman/MeshCore/tree/mqtt-bridge-implementation"
+}

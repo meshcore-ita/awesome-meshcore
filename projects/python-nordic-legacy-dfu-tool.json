@@ -1,0 +1,7 @@
+{
+  "name": "Python Nordic Legacy DFU Tool",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Cross-platform nRF51/nRF52 Bluetooth DFU tool with GUI and CLI.",
+  "repo_url": "https://github.com/recrof/nrf_dfu_py"
+}

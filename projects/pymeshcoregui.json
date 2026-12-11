@@ -1,0 +1,7 @@
+{
+  "name": "PyMeshCoreGUI",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Qt6 and Python desktop client.",
+  "repo_url": "https://github.com/bliksemlabs/PyMeshCoreGUI"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "MeshCoreTel",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Repeater fork of EastMesh with WiFi, HTTPS API, web panel and MQTT.",
+  "repo_url": "https://github.com/VBart/MeshCoreTel-firmware"
+}

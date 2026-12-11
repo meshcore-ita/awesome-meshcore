@@ -1,0 +1,7 @@
+{
+  "name": "Offband MeshCore",
+  "category": "Clients",
+  "subcategory": "Cross-Platform",
+  "description": "Cross-platform client with direct and channel chat.",
+  "repo_url": "https://github.com/OffbandMesh/meshcore-client"
+}

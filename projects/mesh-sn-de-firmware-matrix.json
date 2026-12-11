@@ -1,0 +1,7 @@
+{
+  "name": "mesh-sn.de firmware matrix",
+  "category": "Hardware",
+  "subcategory": "Supported Devices",
+  "description": "Per-device matrix of which MeshCore firmware builds are available.",
+  "website_url": "https://mesh-sn.de/en/devices/matrix"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Boston MeshCore MQTT dashboard",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Live MQTT node presence and traffic metrics.",
+  "website_url": "https://mcmqttdashboard.bostonme.sh/"
+}

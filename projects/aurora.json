@@ -1,0 +1,7 @@
+{
+  "name": "Aurora",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Standalone T-Deck firmware with contact management and BLE companion support.",
+  "repo_url": "https://forge.hackers.town/Wrewdison/Aurora"
+}

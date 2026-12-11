@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-ts",
+  "category": "Libraries and SDKs",
+  "description": "Typed TypeScript client over TCP/WiFi and USB serial.",
+  "repo_url": "https://github.com/dpup/meshcore-ts"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Iceland analyzer",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Maps",
+  "description": "Live CoreScope instance for the Icelandic network.",
+  "website_url": "https://mc.flatuslifir.is/"
+}

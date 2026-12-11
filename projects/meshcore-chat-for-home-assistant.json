@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore Chat for Home Assistant",
+  "category": "Integrations and Bots",
+  "description": "Sidebar chat panel and persistent message store built on meshcore-ha.",
+  "repo_url": "https://github.com/mwolter805/meshcore-ha-chat"
+}

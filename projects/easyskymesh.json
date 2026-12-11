@@ -1,0 +1,7 @@
+{
+  "name": "EasySkyMesh",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Power-saving fork for ultra-low-power repeater and sensor deployments.",
+  "repo_url": "https://github.com/IoTThinks/EasySkyMesh"
+}

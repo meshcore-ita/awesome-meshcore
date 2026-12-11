@@ -1,0 +1,7 @@
+{
+  "name": "QTC",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "Old-school terminal client for Linux and macOS.",
+  "repo_url": "https://github.com/initsixdev/QTC"
+}

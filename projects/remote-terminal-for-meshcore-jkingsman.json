@@ -1,0 +1,6 @@
+{
+  "name": "Remote Terminal for MeshCore (jkingsman)",
+  "category": "Self-Hosted Dashboards",
+  "description": "Power-user terminal with server-side packet capture, bots and MQTT integrations.",
+  "repo_url": "https://github.com/jkingsman/Remote-Terminal-for-MeshCore"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CoreScope (Kpa-clawbot)",
+  "category": "Self-Hosted Dashboards",
+  "description": "Packet analyzer with MQTT ingest, maps, channel chat and per-node analytics.",
+  "repo_url": "https://github.com/Kpa-clawbot/CoreScope"
+}

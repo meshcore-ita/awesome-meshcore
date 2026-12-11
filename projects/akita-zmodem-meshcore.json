@@ -1,0 +1,6 @@
+{
+  "name": "Akita Zmodem MeshCore",
+  "category": "Integrations and Bots",
+  "description": "Lightweight ZMODEM-style file transfer protocol over the MeshCore companion client.",
+  "repo_url": "https://github.com/AkitaEngineering/Akita-Zmodem-MeshCore"
+}

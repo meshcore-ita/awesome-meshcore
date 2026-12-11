@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore M5Burner UnitC6L",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Pre-built MeshCore firmware variants for the M5Stack Unit C6L via M5Burner.",
+  "repo_url": "https://github.com/TheRealHaoLiu/MeshCore-M5Burner-UnitC6L"
+}

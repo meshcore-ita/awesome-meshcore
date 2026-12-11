@@ -1,0 +1,7 @@
+{
+  "name": "MeshCoreQt",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Qt desktop client.",
+  "repo_url": "https://github.com/zhrkvl/MeshCoreQt"
+}

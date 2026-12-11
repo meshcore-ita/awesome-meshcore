@@ -1,0 +1,7 @@
+{
+  "name": "Faro",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "On-device LVGL UI for MeshCore companion firmware on the LilyGo T-Deck and T-Deck Plus; BLE and WiFi companion clients keep working.",
+  "repo_url": "https://github.com/radek-sixi/sixi-tdeck-plus"
+}

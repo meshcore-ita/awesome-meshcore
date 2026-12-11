@@ -1,0 +1,6 @@
+{
+  "name": "Supply Drop BBS",
+  "category": "Integrations and Bots",
+  "description": "Rust BBS for Raspberry Pi with MeshCore and Meshtastic bridges and a plugin system for other transports.",
+  "website_url": "https://supplydrop.meshamerica.com/"
+}

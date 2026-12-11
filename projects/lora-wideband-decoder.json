@@ -1,0 +1,6 @@
+{
+  "name": "Lora Wideband Decoder",
+  "category": "Packet Analysis",
+  "description": "SoapySDR wideband intercept receiver for LoRa traffic.",
+  "repo_url": "https://github.com/persistentcache/Lora-Wideband-Decoder"
+}

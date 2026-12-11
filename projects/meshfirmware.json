@@ -1,0 +1,7 @@
+{
+  "name": "MeshFirmware",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Interactive Windows and Linux scripts for selecting, flashing and compiling releases.",
+  "repo_url": "https://github.com/mikecarper/meshfirmware"
+}

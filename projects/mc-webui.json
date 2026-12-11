@@ -1,0 +1,6 @@
+{
+  "name": "mc-webui",
+  "category": "Self-Hosted Dashboards",
+  "description": "Flask web client with SQLite storage and Docker deployment.",
+  "repo_url": "https://github.com/MarekWo/mc-webui"
+}

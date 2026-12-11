@@ -1,0 +1,7 @@
+{
+  "name": "LoRaMeshNodes",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "Mobile and solar nodes with OpenSCAD enclosures, STL files and BOMs.",
+  "repo_url": "https://github.com/hotwolf/LoRaMeshNodes"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "LoRaHarvesterBox",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "STM32WLE5CC LoRa base board with a BQ25570 energy harvester for MeshCore or Meshtastic nodes.",
+  "repo_url": "https://github.com/h0lad/LoRaHarvesterBox"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-mobile-app",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Hardened Android client, no Google Play Services required.",
+  "repo_url": "https://github.com/thatSFguy/meshcore-mobile-app"
+}

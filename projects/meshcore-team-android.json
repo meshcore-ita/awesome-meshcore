@@ -1,0 +1,8 @@
+{
+  "name": "MeshCore-TEAM",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Android client focused on group operations.",
+  "website_url": "https://play.google.com/store/apps/details?id=com.meshcore.team",
+  "closed_source": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Mycelium",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Browser client for messaging over serial or BLE.",
+  "repo_url": "https://github.com/WattleFoxxo/Mycelium"
+}

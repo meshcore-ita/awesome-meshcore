@@ -1,0 +1,6 @@
+{
+  "name": "MeshMonitor",
+  "category": "Self-Hosted Dashboards",
+  "description": "Self-hosted multi-protocol dashboard with maps, telemetry and automation.",
+  "website_url": "https://meshmonitor.org/"
+}

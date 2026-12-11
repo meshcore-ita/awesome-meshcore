@@ -1,0 +1,7 @@
+{
+  "name": "Yours",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Android encrypted messaging client for LunarCore firmware with onion routing experiments.",
+  "repo_url": "https://github.com/STCisGOOD/yours-x-lunarcore"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "KernWi-Fi live telemetry",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "South Australian live activity feed.",
+  "website_url": "https://meshcore.kernwifi.com.au/live"
+}

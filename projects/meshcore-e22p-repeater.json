@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore E22P Repeater",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "XIAO ESP32-S3 repeater with an Ebyte E22P module, wiring and firmware.",
+  "repo_url": "https://github.com/Sukecz/MeshCore-E22P-Repeater"
+}

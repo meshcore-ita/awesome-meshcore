@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore Beacon",
+  "category": "Self-Hosted Dashboards",
+  "description": "Go collector with PostgreSQL storage, WebSocket streaming and a React frontend.",
+  "repo_url": "https://github.com/MeshCore-Beacon/beacon-server"
+}

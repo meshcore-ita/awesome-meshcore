@@ -1,0 +1,80 @@
+import json
+
+import pytest
+
+from scripts.project_catalog import load_catalog
+
+
+def write_project(directory, slug, *, name=None, category="Libraries and SDKs", **extra):
+    (directory / f"{slug}.json").write_text(
+        json.dumps({
+            "name": name or slug,
+            "category": category,
+            "description": slug,
+            **extra,
+        }),
+        encoding="utf-8",
+    )
+
+
+def test_catalog_lists_schema_categories_independently_of_project_order(tmp_path):
+    write_project(tmp_path, "a", name="Zulu", category="Clients", repo_url="https://github.com/owner/a")
+    write_project(tmp_path, "b", name="alpha", category="Clients", website_url="https://example.com/b")
+    write_project(tmp_path, "c", name="beta", category="Communities", website_url="https://example.com/c")
+    write_project(tmp_path, "d", name="Able", website_url="https://example.com/d", repo_url="https://github.com/owner/d")
+    catalog = load_catalog(tmp_path)
+    assert catalog["categories"][:3] == ["Official Resources", "Clients", "Libraries and SDKs"]
+    assert [entry["name"] for entry in catalog["projects"]] == ["Zulu", "alpha", "beta", "Able"]
+
+
+def test_catalog_reports_invalid_entry_filename(tmp_path):
+    write_project(tmp_path, "Bad", website_url="https://example.com")
+    with pytest.raises(ValueError, match=r"Bad\.json: expected a lowercase"):
+        load_catalog(tmp_path)
+
+
+def test_catalog_groups_subcategories_by_category_in_schema_order(tmp_path):
+    write_project(tmp_path, "a", category="Communities", subcategory="italy", website_url="https://example.com/a")
+    write_project(tmp_path, "b", category="Communities", subcategory="Germany", website_url="https://example.com/b")
+    write_project(tmp_path, "c", category="Clients", subcategory="Web", website_url="https://example.com/c")
+    write_project(tmp_path, "d", category="Communities", subcategory="Germany", website_url="https://example.com/d")
+    write_project(tmp_path, "e", category="Utilities", website_url="https://example.com/e")
+    subcategories = load_catalog(tmp_path)["subcategories"]
+    assert list(subcategories) == ["Clients", "Communities"]
+    assert subcategories["Communities"] == ["Germany", "italy"]
+
+
+def test_catalog_rejects_closed_source_false(tmp_path):
+    write_project(tmp_path, "open", website_url="https://example.com", closed_source=False)
+    with pytest.raises(ValueError, match=r"open\.json: \$\.closed_source"):
+        load_catalog(tmp_path)
+
+
+def test_catalog_requires_at_least_one_link(tmp_path):
+    write_project(tmp_path, "missing")
+    with pytest.raises(ValueError, match=r"missing\.json: .*not valid under any"):
+        load_catalog(tmp_path)
+
+
+@pytest.mark.parametrize("field", ["repo_url", "website_url"])
+def test_catalog_enforces_uri_format(tmp_path, field):
+    write_project(tmp_path, "invalid", **{field: "https://example.com/invalid path"})
+    with pytest.raises(ValueError, match=r"invalid\.json: .*is not a 'uri'"):
+        load_catalog(tmp_path)
+
+
+def test_catalog_accepts_optional_https_screenshot(tmp_path):
+    url = "https://example.com/preview.webp"
+    write_project(tmp_path, "preview", website_url="https://example.com", screenshot=url)
+    assert load_catalog(tmp_path)["projects"][0]["screenshot"] == url
+
+    write_project(tmp_path, "preview", website_url="https://example.com", screenshot="http://example.com/preview.webp")
+    with pytest.raises(ValueError, match=r"\$\.screenshot"):
+        load_catalog(tmp_path)
+
+
+def test_catalog_rejects_duplicate_urls(tmp_path):
+    write_project(tmp_path, "first", repo_url="https://EXAMPLE.com/project")
+    write_project(tmp_path, "second", website_url="https://example.com/project/")
+    with pytest.raises(ValueError, match=r"second\.json: duplicate project URL .*first\.json"):
+        load_catalog(tmp_path)

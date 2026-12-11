@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore ESP Repeater Extended",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Build overlay adding a WiFi TCP bridge, HTTP ops panel and MQTT reporting.",
+  "repo_url": "https://github.com/zm0ra/meshcore-esp-repeater-extended"
+}

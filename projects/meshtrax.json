@@ -1,0 +1,7 @@
+{
+  "name": "meshtrax",
+  "category": "Clients",
+  "subcategory": "Android",
+  "description": "Flutter Android client with mapping and messaging.",
+  "repo_url": "https://github.com/venamartin/meshtrax"
+}

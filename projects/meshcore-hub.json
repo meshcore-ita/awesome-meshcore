@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-hub",
+  "category": "Self-Hosted Dashboards",
+  "description": "Collector, REST API and dashboard backed by PostgreSQL.",
+  "repo_url": "https://github.com/ipnet-mesh/meshcore-hub"
+}

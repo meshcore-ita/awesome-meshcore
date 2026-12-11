@@ -1,0 +1,7 @@
+{
+  "name": "tui-meshcore",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "Terminal chat client with persistent history and regional presets.",
+  "repo_url": "https://github.com/guax/tui-meshcore"
+}

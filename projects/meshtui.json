@@ -1,0 +1,7 @@
+{
+  "name": "meshtui",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "Textual terminal client with delivery tracking and device management.",
+  "repo_url": "https://github.com/ekollof/meshtui"
+}

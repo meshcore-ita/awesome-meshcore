@@ -1,0 +1,6 @@
+{
+  "name": "LiteScope",
+  "category": "Self-Hosted Dashboards",
+  "description": "Lightweight MQTT dashboard for node and telemetry monitoring.",
+  "repo_url": "https://github.com/RikoDEV/litescope"
+}

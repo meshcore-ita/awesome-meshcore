@@ -1,0 +1,7 @@
+{
+  "name": "MCRS",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Protocol-compatible MeshCore repeater firmware rewritten in Rust with Embassy.",
+  "repo_url": "https://github.com/neilalexander/mcrs"
+}

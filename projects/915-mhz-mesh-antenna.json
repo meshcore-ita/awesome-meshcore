@@ -1,0 +1,7 @@
+{
+  "name": "915 MHz Mesh Antenna",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "Stacked collinear antenna with simulation files and build dimensions.",
+  "repo_url": "https://github.com/ellisgl/915-mesh-antenna"
+}

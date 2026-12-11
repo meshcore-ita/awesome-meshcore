@@ -1,0 +1,7 @@
+{
+  "name": "MeshCorium",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Self-hosted client with a local web interface and hybrid contact system.",
+  "repo_url": "https://github.com/PEG4TRON/MeshCorium"
+}

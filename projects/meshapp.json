@@ -1,0 +1,7 @@
+{
+  "name": "MeshApp",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Desktop client for MeshCore and Meshtastic with telemetry views.",
+  "repo_url": "https://github.com/smikme/meshapp"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-packet-knife",
+  "category": "Packet Analysis",
+  "description": "Packet inspection and WebGPU hashtag channel key bruteforcing.",
+  "repo_url": "https://github.com/jkingsman/meshcore-packet-knife"
+}

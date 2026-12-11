@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Cardputer ADV (Stachugit)",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Standalone TFT and keyboard interface for the Cardputer ADV.",
+  "repo_url": "https://github.com/Stachugit/MeshCore-Cardputer-ADV"
+}

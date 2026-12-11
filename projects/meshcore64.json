@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore64",
+  "category": "Clients",
+  "subcategory": "Other Platforms",
+  "description": "Commodore 64 chat client over a SwiftLink-compatible serial cartridge.",
+  "repo_url": "https://github.com/swannman/meshcore64"
+}

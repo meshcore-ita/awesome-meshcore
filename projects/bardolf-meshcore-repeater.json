@@ -1,0 +1,7 @@
+{
+  "name": "bardolf MeshCore Repeater",
+  "category": "Hardware",
+  "subcategory": "DIY Builds",
+  "description": "Solar repeater with FreeCAD enclosure, STL files and full BOM.",
+  "repo_url": "https://github.com/bardolf/meshcore-repeater"
+}

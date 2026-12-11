@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-mcp",
+  "category": "Integrations and Bots",
+  "description": "Model Context Protocol server exposing a node to AI agents.",
+  "repo_url": "https://github.com/dpup/meshcore-mcp"
+}

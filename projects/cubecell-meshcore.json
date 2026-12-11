@@ -1,0 +1,7 @@
+{
+  "name": "CubeCell MeshCore",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Minimal repeater firmware for Heltec CubeCell boards.",
+  "repo_url": "https://github.com/atomozero/CubeCellMeshCore"
+}

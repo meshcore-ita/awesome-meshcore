@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore-OTA-Flasher",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Windows tool for nRF52840 firmware updates over Bluetooth LE.",
+  "repo_url": "https://github.com/Dreikor17/MeshCore-OTA-Flasher"
+}

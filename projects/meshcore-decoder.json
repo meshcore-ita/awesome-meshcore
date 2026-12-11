@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-decoder",
+  "category": "Packet Analysis",
+  "description": "TypeScript packet decoder with full cryptographic support.",
+  "repo_url": "https://github.com/michaelhart/meshcore-decoder"
+}

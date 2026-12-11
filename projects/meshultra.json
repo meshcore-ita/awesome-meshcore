@@ -1,0 +1,8 @@
+{
+  "name": "MeshUltra",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Phone-like UI firmware for the LilyGo T-Deck and T-Deck Plus.",
+  "website_url": "https://tdeck.ubnzeek.com/",
+  "closed_source": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "PicoMeshCore",
+  "category": "Clients",
+  "subcategory": "Other Platforms",
+  "description": "MMBasic companion client for the Raspberry Pi Pico over UART.",
+  "repo_url": "https://github.com/Vigoleis912/PicoMeshCore"
+}

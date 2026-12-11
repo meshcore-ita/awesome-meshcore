@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore UI for Home Assistant",
+  "category": "Integrations and Bots",
+  "description": "Sidebar dashboard on top of meshcore-ha with chat, contacts and maps.",
+  "repo_url": "https://github.com/Ratty7198/MeshCore-HA-UI"
+}

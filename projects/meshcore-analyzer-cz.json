@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Analyzer (CZ)",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Czech instance with live packet visualisation, node tracking and route analysis.",
+  "website_url": "https://analyzer.meshcore.cz/"
+}

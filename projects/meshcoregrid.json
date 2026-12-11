@@ -1,0 +1,7 @@
+{
+  "name": "MeshcoreGRID",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Touch-first handheld firmware with a standalone GRID interface.",
+  "repo_url": "https://github.com/Quark1980/MeshcoreGRID"
+}

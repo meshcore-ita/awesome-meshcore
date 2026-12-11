@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Companion",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Self-hosted web client with signal diagnostics, antenna placement mode and signed channel posts against name spoofing.",
+  "repo_url": "https://github.com/edleeman17/meshcore-companion"
+}

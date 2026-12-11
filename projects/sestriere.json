@@ -1,0 +1,7 @@
+{
+  "name": "Sestriere",
+  "category": "Clients",
+  "subcategory": "Other Platforms",
+  "description": "Native Haiku OS client with maps, packet analysis and repeater administration.",
+  "repo_url": "https://github.com/atomozero/Sestriere"
+}

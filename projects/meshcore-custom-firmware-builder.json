@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Custom Firmware Builder",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Web builder for custom images on ESP32 boards.",
+  "repo_url": "https://github.com/christian45410/meshcore-cfw-builder"
+}

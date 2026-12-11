@@ -1,0 +1,7 @@
+{
+  "name": "Reticulum Network Planner",
+  "category": "Maps and Diagnostics",
+  "subcategory": "RF Planning",
+  "description": "Calculates optimal node placement over a geographic area from terrain data; applies to MeshCore too.",
+  "repo_url": "https://github.com/0xSeren/Reticulum-Network-Planner"
+}

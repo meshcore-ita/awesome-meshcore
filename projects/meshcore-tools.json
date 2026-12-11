@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Tools",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Repeater configurator and region code lookup helpers.",
+  "website_url": "https://meshcore.envoyage.io/"
+}

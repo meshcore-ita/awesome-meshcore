@@ -1,0 +1,7 @@
+{
+  "name": "QMeshcoreApp",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Qt6/QML desktop companion with BLE/serial, map and RX log.",
+  "repo_url": "https://github.com/FelixvdDonk/QMeshcoreApp"
+}

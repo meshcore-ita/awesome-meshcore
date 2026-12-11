@@ -1,0 +1,7 @@
+{
+  "name": "Belgian MQTT analyzer",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "CoreScope instance for Belgian traffic.",
+  "website_url": "https://analyzer.on8ar.eu/"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-rs",
+  "category": "Libraries and SDKs",
+  "description": "Rust port of the Python library.",
+  "repo_url": "https://github.com/andrewdavidmackenzie/meshcore-rs"
+}

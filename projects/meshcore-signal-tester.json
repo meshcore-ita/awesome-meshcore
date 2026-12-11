@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore Signal Tester",
+  "category": "Packet Analysis",
+  "description": "Web and Android RSSI/SNR analysis with GPS-tagged 3D mapping.",
+  "repo_url": "https://github.com/kybl/meshcore-signal-tester"
+}

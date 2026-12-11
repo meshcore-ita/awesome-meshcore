@@ -1,0 +1,7 @@
+{
+  "name": "MCO Advanced",
+  "category": "Clients",
+  "subcategory": "Cross-Platform",
+  "description": "MeshCore Open fork with lossless image sending, built-in wardriving and text compression.",
+  "repo_url": "https://github.com/HDDen/meshcore-open"
+}

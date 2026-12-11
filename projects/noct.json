@@ -1,0 +1,7 @@
+{
+  "name": "NOCT",
+  "category": "Self-Hosted Dashboards",
+  "description": "All-in-one dashboard bringing APRS, ADS-B, MeshCore, JS8Call, packet radio, Winlink and GOES weather satellite data together.",
+  "website_url": "https://noct.systems/",
+  "closed_source": true
+}

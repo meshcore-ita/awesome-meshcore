@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore PaperUI",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "E-paper handheld firmware with standalone messaging, GPS and maps.",
+  "repo_url": "https://github.com/dz0ny/meshcore-paperui"
+}

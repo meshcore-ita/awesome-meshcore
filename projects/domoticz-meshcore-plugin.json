@@ -1,0 +1,6 @@
+{
+  "name": "Domoticz MeshCore Plugin",
+  "category": "Integrations and Bots",
+  "description": "Exposes nodes, telemetry and messaging as native Domoticz devices.",
+  "repo_url": "https://github.com/galadril/Domoticz-MeshCore-Plugin"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MCSim",
+  "category": "Packet Analysis",
+  "description": "Deterministic simulation framework for firmware testing.",
+  "repo_url": "https://github.com/Brent-A/mcsim"
+}

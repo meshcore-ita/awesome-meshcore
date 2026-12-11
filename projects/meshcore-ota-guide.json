@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore OTA guide",
+  "category": "Guides and Learning",
+  "description": "Step-by-step OTA firmware updates for repeaters and room servers.",
+  "repo_url": "https://github.com/Mraanderson/meshcore-ota"
+}

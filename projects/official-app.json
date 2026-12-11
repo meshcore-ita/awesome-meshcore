@@ -1,0 +1,8 @@
+{
+  "name": "Official app",
+  "category": "Clients",
+  "subcategory": "Cross-Platform",
+  "description": "Proprietary companion app, also on Google Play and the App Store.",
+  "website_url": "https://files.liamcottle.net/MeshCore/",
+  "closed_source": true
+}

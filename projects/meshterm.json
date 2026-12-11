@@ -1,0 +1,7 @@
+{
+  "name": "MeshTerm",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "Cross-platform TUI client over USB, BLE or TCP with maps, traceroute and message path views.",
+  "website_url": "https://meshterm.net/"
+}

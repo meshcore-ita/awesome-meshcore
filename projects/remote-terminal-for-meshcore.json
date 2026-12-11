@@ -1,0 +1,7 @@
+{
+  "name": "Remote Terminal for MeshCore",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "Remote terminal for repeaters with packet capture and MQTT.",
+  "repo_url": "https://github.com/MichTronics/Remote-Terminal-for-MeshCore"
+}

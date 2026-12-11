@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore TEAM enhanced firmware",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Autonomous tracker fork adding team GPS tracking and smart forwarding control.",
+  "repo_url": "https://github.com/tmacinc/MeshCore"
+}

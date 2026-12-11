@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore ATAK Plugin",
+  "category": "Integrations and Bots",
+  "description": "ATAK plugin for the MeshCore BLE companion transport.",
+  "repo_url": "https://github.com/atakmaps/TAK-MESHCORE"
+}

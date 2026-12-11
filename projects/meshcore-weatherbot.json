@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore WeatherBot",
+  "category": "Integrations and Bots",
+  "description": "Node.js weather forecast and lightning alert bot for mesh channels.",
+  "repo_url": "https://github.com/recrof/MeshCore-WeatherBot"
+}

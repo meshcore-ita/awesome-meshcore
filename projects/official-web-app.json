@@ -1,0 +1,8 @@
+{
+  "name": "Official web app",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Browser build of the official companion app.",
+  "website_url": "https://app.meshcore.nz/",
+  "closed_source": true
+}

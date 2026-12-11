@@ -1,0 +1,7 @@
+{
+  "name": "Biper",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Product fork of MeshCore built for a simple, dependable off-grid emergency link.",
+  "repo_url": "https://github.com/fiedoruk/biper-lora"
+}

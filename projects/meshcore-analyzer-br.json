@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Analyzer (BR)",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Portuguese-translated CoreScope instance for the Brazilian network, with live packet map and node tracking.",
+  "website_url": "https://meshcore.com.br/corescope/"
+}

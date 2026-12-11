@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore mishmesh",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "On-device UI making a companion radio usable without a paired phone.",
+  "repo_url": "https://github.com/burakcan/MeshCore-mishmesh"
+}

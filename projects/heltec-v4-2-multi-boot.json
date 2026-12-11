@@ -1,0 +1,7 @@
+{
+  "name": "Heltec V4.2 Multi-Boot",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Boot selector that switches between MeshCore, Meshtastic and RNode images.",
+  "repo_url": "https://github.com/Finmacjones/HeltecV4.2MultiBoot"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "MeshCoreRPI",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Fork building and running MeshCore natively on a Raspberry Pi with a Waveshare LoRa HAT.",
+  "repo_url": "https://github.com/dabeani/MeshCoreRPI"
+}

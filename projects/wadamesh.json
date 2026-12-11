@@ -1,0 +1,7 @@
+{
+  "name": "Wadamesh",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Touch-UI LVGL firmware for T-Deck and Heltec V4 TFT.",
+  "repo_url": "https://github.com/ALLFATHER-BV/wadamesh"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MeshRes",
+  "category": "Integrations and Bots",
+  "description": "Streams mesh messages into the Resonite social VR platform.",
+  "repo_url": "https://github.com/bryantkelley/MeshRes"
+}

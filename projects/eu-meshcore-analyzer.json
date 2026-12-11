@@ -1,0 +1,7 @@
+{
+  "name": "EU Meshcore Analyzer",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Live visual map of European MeshCore LoRa network traffic.",
+  "website_url": "https://meshcore-analyzer.eu/"
+}

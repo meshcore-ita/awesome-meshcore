@@ -1,0 +1,7 @@
+{
+  "name": "weebl2000's Firmware Builder",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Builds and downloads firmware images for supported boards.",
+  "website_url": "https://mcimages.weebl.me/"
+}

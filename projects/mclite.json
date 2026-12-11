@@ -1,0 +1,7 @@
+{
+  "name": "MCLite",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Lightweight communicator firmware for the T-Deck Plus and T-Watch Ultra.",
+  "repo_url": "https://github.com/laserir/MCLite"
+}

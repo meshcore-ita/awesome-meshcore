@@ -1,0 +1,6 @@
+{
+  "name": "MeshBBS",
+  "category": "Integrations and Bots",
+  "description": "Bulletin board system with public boards and private messages over MeshCore.",
+  "repo_url": "https://github.com/atomozero/MeshBBS"
+}

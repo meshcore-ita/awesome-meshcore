@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore gui",
+  "category": "Clients",
+  "subcategory": "Desktop",
+  "description": "Native desktop client over BLE, no firmware changes required.",
+  "repo_url": "https://github.com/pe1hvh/meshcore-gui"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MeshCore Channels catalog",
+  "category": "Utilities",
+  "description": "Community-editable JSON catalog of MeshCore channels grouped by country.",
+  "repo_url": "https://github.com/marcelverdult/meshcore-channels"
+}

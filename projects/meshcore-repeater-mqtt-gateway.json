@@ -1,0 +1,6 @@
+{
+  "name": "Meshcore-Repeater-MQTT-Gateway",
+  "category": "Integrations and Bots",
+  "description": "Gateway firmware bridging repeaters to MQTT.",
+  "repo_url": "https://github.com/jmead/Meshcore-Repeater-MQTT-Gateway"
+}

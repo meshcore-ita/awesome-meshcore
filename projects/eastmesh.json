@@ -1,0 +1,7 @@
+{
+  "name": "EastMesh",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "MQTT repeater and WiFi companion builds with prebuilt releases.",
+  "repo_url": "https://github.com/xJARiD/MeshCore-EastMesh"
+}

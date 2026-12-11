@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-packet-capture",
+  "category": "Packet Analysis",
+  "description": "Capture packets from a companion radio and publish to MQTT.",
+  "repo_url": "https://github.com/agessaman/meshcore-packet-capture"
+}

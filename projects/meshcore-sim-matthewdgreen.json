@@ -1,0 +1,6 @@
+{
+  "name": "meshcore_sim",
+  "category": "Packet Analysis",
+  "description": "Discrete-event simulator running real firmware routing logic.",
+  "repo_url": "https://github.com/matthewdgreen/meshcore_sim"
+}

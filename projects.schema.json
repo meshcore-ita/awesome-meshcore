@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/meshcore-ita/awesome-meshcore/blob/main/projects.schema.json",
+  "title": "Awesome MeshCore projects",
+  "description": "Schema for projects and resources listed by awesome-meshcore.",
+  "$ref": "#/$defs/project",
+  "$defs": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "category", "description"],
+      "anyOf": [
+        { "required": ["repo_url"] },
+        { "required": ["website_url"] }
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Official Resources",
+            "Clients",
+            "Libraries and SDKs",
+            "Integrations and Bots",
+            "Self-Hosted Dashboards",
+            "Packet Analysis",
+            "Utilities",
+            "Firmware and Flashing",
+            "Hardware",
+            "Maps and Diagnostics",
+            "Guides and Learning",
+            "Communities"
+          ]
+        },
+        "subcategory": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional grouping inside the category: platform for clients, country for communities, and so on."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "closed_source": {
+          "const": true,
+          "description": "Set only for proprietary projects; omit for open source."
+        },
+        "icon": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Optional icon displayed alongside the project name."
+        },
+        "screenshot": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Optional screenshot displayed in the web catalog."
+        },
+        "repo_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Source repository or project directory within it. GitHub repositories are used to fetch stars and activity."
+        },
+        "website_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Project homepage or resource page, displayed when no repository URL is provided."
+        }
+      }
+    }
+  }
+}

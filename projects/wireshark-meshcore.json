@@ -1,0 +1,6 @@
+{
+  "name": "wireshark-meshcore",
+  "category": "Packet Analysis",
+  "description": "Wireshark dissector and pcapng converter.",
+  "repo_url": "https://github.com/aaronb/wireshark-meshcore"
+}

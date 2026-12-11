@@ -1,0 +1,8 @@
+{
+  "name": "MeshOS",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Standalone firmware and companion app suite for the Elecrow ThinkNode M9 and LilyGo T-Deck, distributed as APK and firmware releases.",
+  "repo_url": "https://github.com/andymux/meshos-releases",
+  "closed_source": true
+}

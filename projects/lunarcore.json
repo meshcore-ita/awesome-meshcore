@@ -1,0 +1,7 @@
+{
+  "name": "LunarCore",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Multi-protocol ESP32-S3 firmware combining MeshCore, Meshtastic and RNode/KISS.",
+  "repo_url": "https://github.com/STCisGOOD/lunarcore"
+}

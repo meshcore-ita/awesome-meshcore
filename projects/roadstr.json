@@ -1,0 +1,7 @@
+{
+  "name": "Roadstr",
+  "category": "Clients",
+  "subcategory": "Other Platforms",
+  "description": "Road-event reporting over signed Nostr events with MeshCore as transport.",
+  "repo_url": "https://github.com/jooray/roadstr"
+}

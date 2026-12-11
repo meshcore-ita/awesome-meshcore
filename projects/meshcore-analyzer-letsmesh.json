@@ -1,0 +1,7 @@
+{
+  "name": "MeshCore Analyzer (letsmesh)",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Node connectivity, packet analysis and mesh health metrics.",
+  "website_url": "https://analyzer.letsmesh.net/"
+}

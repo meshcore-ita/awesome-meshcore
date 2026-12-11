@@ -1,0 +1,7 @@
+{
+  "name": "Mesh Loader",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Dual-boot loader keeping MeshCore and Meshtastic in separate ESP32 partitions.",
+  "repo_url": "https://github.com/eliahreeves/mesh-loader"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "RNS Gateway",
+  "category": "Integrations and Bots",
+  "description": "Runs a Reticulum transport and TCP server alongside MeshCore firmware on one Heltec V4.",
+  "repo_url": "https://github.com/genemichael/rns-gateway"
+}

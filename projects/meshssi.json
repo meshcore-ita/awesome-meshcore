@@ -1,0 +1,7 @@
+{
+  "name": "meshssi",
+  "category": "Clients",
+  "subcategory": "Terminal",
+  "description": "irssi-style terminal client with chat, packet monitor, map and repeater administration.",
+  "repo_url": "https://github.com/dmellok/meshssi"
+}

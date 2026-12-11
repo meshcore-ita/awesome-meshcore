@@ -1,0 +1,7 @@
+{
+  "name": "MeshForge",
+  "category": "Firmware and Flashing",
+  "subcategory": "Flashing and Updating",
+  "description": "Cloud firmware builder and web flasher for LoRa mesh devices.",
+  "repo_url": "https://github.com/MeshEnvy/mesh-forge"
+}

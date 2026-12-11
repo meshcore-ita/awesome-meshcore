@@ -1,0 +1,7 @@
+{
+  "name": "SolarOS",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "ESP32 pocket-terminal OS with a MeshCore companion job over a local LoRa radio or a BLE-paired node.",
+  "repo_url": "https://github.com/nilseuropa/solar_os"
+}

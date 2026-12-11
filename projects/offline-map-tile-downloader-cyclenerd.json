@@ -1,0 +1,6 @@
+{
+  "name": "Offline Map Tile Downloader (Cyclenerd)",
+  "category": "Utilities",
+  "description": "Downloads offline OSM tiles for MeshCore, MeshOS and Meshtastic T-Deck apps.",
+  "repo_url": "https://github.com/Cyclenerd/offline-map-tile-downloader"
+}

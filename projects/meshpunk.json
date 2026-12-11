@@ -1,0 +1,7 @@
+{
+  "name": "MeshPunk",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "LVGL and Lua handheld firmware for the LilyGo T-Deck.",
+  "repo_url": "https://github.com/PhilMo6/meshpunk"
+}

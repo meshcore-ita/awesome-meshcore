@@ -1,0 +1,7 @@
+{
+  "name": "Meshcoretel.io",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Public telemetry with a live packet map, propagation trees, link load and wardrive coverage.",
+  "website_url": "https://meshcoretel.io/"
+}

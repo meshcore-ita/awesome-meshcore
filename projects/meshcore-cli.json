@@ -1,0 +1,6 @@
+{
+  "name": "meshcore-cli",
+  "category": "Libraries and SDKs",
+  "description": "Official command line interface for nodes.",
+  "repo_url": "https://github.com/meshcore-dev/meshcore-cli"
+}

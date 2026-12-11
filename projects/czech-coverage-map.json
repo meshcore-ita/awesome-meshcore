@@ -1,0 +1,7 @@
+{
+  "name": "Czech coverage map",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Maps",
+  "description": "Czech coverage with terrain-aware planning.",
+  "website_url": "https://pokryti.meshcore.cz/"
+}

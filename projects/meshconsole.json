@@ -1,0 +1,7 @@
+{
+  "name": "MeshConsole",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Web interface and CLI for MeshCore and Meshtastic devices.",
+  "repo_url": "https://github.com/m9wav/MeshConsole"
+}

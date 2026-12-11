@@ -1,0 +1,6 @@
+{
+  "name": "openHop Core",
+  "category": "Libraries and SDKs",
+  "description": "Python reimplementation of the protocol and routing stack, with direct SX1262 support.",
+  "repo_url": "https://github.com/openhop-dev/openhop_core"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "InkCore",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "BLE companion firmware for small e-paper devices with configurable applets.",
+  "repo_url": "https://codeberg.org/todd-herbert/InkCore"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "openHop Repeater UI",
+  "category": "Self-Hosted Dashboards",
+  "description": "Vue 3 web dashboard for monitoring and managing an openHop Repeater.",
+  "repo_url": "https://github.com/openhop-dev/openHop_RepeaterUI"
+}

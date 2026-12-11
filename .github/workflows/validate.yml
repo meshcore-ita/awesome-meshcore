@@ -1,0 +1,41 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+    paths:
+      - projects/**
+      - projects.schema.json
+      - pyproject.toml
+      - uv.lock
+      - scripts/project_catalog.py
+      - scripts/github_metadata.py
+      - scripts/build_catalog.py
+      - site/**
+      - tests/**
+      - .github/workflows/validate.yml
+
+permissions:
+  contents: read
+
+jobs:
+  projects:
+    name: Validate projects
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6
+
+      - name: Test catalog validation and GitHub metadata
+        run: uv run pytest
+
+      - name: Validate project data and build static catalog
+        run: uv run --locked scripts/build_catalog.py
+
+      - name: Check JavaScript syntax
+        run: node --check dist/catalog.js
