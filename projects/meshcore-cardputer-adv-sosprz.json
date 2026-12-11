@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Flashable ESP32-S3 UI images for the Cardputer ADV.",
+  "description_it": "Immagini UI per ESP32-S3 da flashare sul Cardputer ADV.",
   "repo_url": "https://github.com/sosprz/meshcore-cardputer-adv"
 }

@@ -2,5 +2,6 @@
   "name": "SpamGuard for openHop",
   "category": "Integrations and Bots",
   "description": "Channel spam filter for openHop Repeater that spots spam campaigns and blocks the repeater they enter through.",
+  "description_it": "Filtro antispam dei canali per openHop Repeater che individua le campagne di spam e blocca il repeater da cui entrano.",
   "repo_url": "https://github.com/flackrat/openhop-spamguard"
 }

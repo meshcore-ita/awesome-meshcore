@@ -2,5 +2,6 @@
   "name": "MeshCore Web Keygen",
   "category": "Utilities",
   "description": "Client-side vanity Ed25519 key generator with custom hex prefixes.",
+  "description_it": "Generatore client-side di chiavi Ed25519 vanity con prefissi esadecimali personalizzati.",
   "website_url": "https://gessaman.com/mc-keygen/"
 }

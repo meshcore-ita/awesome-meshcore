@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "irssi-style terminal client with chat, packet monitor, map and repeater administration.",
+  "description_it": "Client da terminale in stile irssi con chat, monitor dei pacchetti, mappa e amministrazione dei repeater.",
   "repo_url": "https://github.com/dmellok/meshssi"
 }

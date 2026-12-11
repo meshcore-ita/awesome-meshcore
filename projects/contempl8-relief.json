@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Free browser 3D terrain block viewer for inspecting the landform around a site; can be slow on large areas.",
+  "description_it": "Visualizzatore 3D gratuito via browser di blocchi di terreno per esaminare la morfologia attorno a un sito; può essere lento su aree estese.",
   "website_url": "https://contempl8.io/tools/relief/"
 }

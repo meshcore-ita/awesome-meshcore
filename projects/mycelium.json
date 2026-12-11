@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Browser client for messaging over serial or BLE.",
+  "description_it": "Client da browser per la messaggistica via seriale o BLE.",
   "repo_url": "https://github.com/WattleFoxxo/Mycelium"
 }

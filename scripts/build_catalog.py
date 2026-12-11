@@ -30,11 +30,15 @@ def main():
     output.mkdir(exist_ok=True)
     # Keep cached CSS and JavaScript in sync with the HTML across deployments.
     html = (source / "index.html").read_text(encoding="utf-8")
-    for filename in ("catalog.css", "catalog.js"):
-        contents = (source / filename).read_bytes()
-        version = hashlib.sha256(contents).hexdigest()[:12]
-        html = html.replace(f'"./{filename}"', f'"./{filename}?v={version}"')
-        (output / filename).write_bytes(contents)
+    # catalog.js imports i18n.js, so version i18n.js first and rewrite that import too.
+    versioned = {}
+    for filename in ("i18n.js", "catalog.css", "catalog.js"):
+        contents = (source / filename).read_text(encoding="utf-8")
+        for dependency, version in versioned.items():
+            contents = contents.replace(f'"./{dependency}"', f'"./{dependency}?v={version}"')
+        versioned[filename] = hashlib.sha256(contents.encode()).hexdigest()[:12]
+        html = html.replace(f'"./{filename}"', f'"./{filename}?v={versioned[filename]}"')
+        (output / filename).write_text(contents, encoding="utf-8")
     (output / "index.html").write_text(html, encoding="utf-8")
     for filename in ("github.svg", "gitlab.svg", "star.svg", "THIRD-PARTY-NOTICES.md"):
         shutil.copyfile(source / filename, output / filename)

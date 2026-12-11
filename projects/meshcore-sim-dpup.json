@@ -2,5 +2,6 @@
   "name": "meshcore-sim",
   "category": "Packet Analysis",
   "description": "Deterministic network simulator for testing without radios.",
+  "description_it": "Simulatore di rete deterministico per fare test senza radio.",
   "repo_url": "https://github.com/dpup/meshcore-sim"
 }

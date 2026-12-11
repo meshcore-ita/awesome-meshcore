@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Standalone messenger firmware for the LilyGo T-Deck and T-Lora Pager with touch UI, offline maps, repeater tools and browser flashing.",
+  "description_it": "Firmware di messaggistica standalone per LilyGo T-Deck e T-Lora Pager con interfaccia touch, mappe offline, strumenti per repeater e flashing da browser.",
   "website_url": "https://squatchmesh.com/"
 }

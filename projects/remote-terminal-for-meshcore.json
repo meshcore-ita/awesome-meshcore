@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Remote terminal for repeaters with packet capture and MQTT.",
+  "description_it": "Terminale remoto per repeater con cattura pacchetti e MQTT.",
   "repo_url": "https://github.com/MichTronics/Remote-Terminal-for-MeshCore"
 }

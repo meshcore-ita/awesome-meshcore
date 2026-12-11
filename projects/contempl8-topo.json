@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Free browser elevation profile along a drawn line, useful for rough line-of-sight checks.",
+  "description_it": "Profilo altimetrico gratuito via browser lungo una linea tracciata, utile per verifiche approssimative di visibilità ottica.",
   "website_url": "https://contempl8.io/tools/topo/"
 }

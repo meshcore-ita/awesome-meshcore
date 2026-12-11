@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Textual terminal client with delivery tracking and device management.",
+  "description_it": "Client da terminale basato su Textual con tracciamento delle consegne e gestione dei dispositivi.",
   "repo_url": "https://github.com/ekollof/meshtui"
 }

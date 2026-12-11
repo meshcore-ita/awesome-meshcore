@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Live visual map of European MeshCore LoRa network traffic.",
+  "description_it": "Mappa visiva in tempo reale del traffico della rete LoRa MeshCore europea.",
   "website_url": "https://meshcore-analyzer.eu/"
 }

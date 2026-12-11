@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "E-paper handheld firmware with standalone messaging, GPS and maps.",
+  "description_it": "Firmware per palmari e-paper con messaggistica autonoma, GPS e mappe.",
   "repo_url": "https://github.com/dz0ny/meshcore-paperui"
 }

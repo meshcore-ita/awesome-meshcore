@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "United States",
   "description": "Statewide Texas network with a shared MQTT broker.",
+  "description_it": "Rete estesa a tutto il Texas con un broker MQTT condiviso.",
   "website_url": "https://meshtexas.org/"
 }

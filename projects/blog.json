@@ -2,5 +2,6 @@
   "name": "Blog",
   "category": "Official Resources",
   "description": "Official announcements and releases.",
+  "description_it": "Annunci e release ufficiali.",
   "website_url": "https://blog.meshcore.io/"
 }

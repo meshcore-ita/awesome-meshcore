@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Flutter wardriving app for mapping coverage.",
+  "description_it": "App Flutter di wardriving per mappare la copertura.",
   "repo_url": "https://github.com/mintylinux/Meshcore-Wardrive-Android"
 }

@@ -2,5 +2,6 @@
   "name": "Habr MeshCore series (NanoVHF)",
   "category": "Guides and Learning",
   "description": "Russian-language multi-part explainer comparing MeshCore's routing to Meshtastic's flood network.",
+  "description_it": "Serie esplicativa in più parti in lingua russa che confronta il routing di MeshCore con la rete flood di Meshtastic.",
   "website_url": "https://habr.com/ru/articles/1056050/"
 }

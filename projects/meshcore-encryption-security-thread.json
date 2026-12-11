@@ -2,5 +2,6 @@
   "name": "MeshCore encryption security thread",
   "category": "Guides and Learning",
   "description": "Long-running open issue on AES-ECB and padding weaknesses and the proposed v2 encryption migration.",
+  "description_it": "Issue aperta da tempo sulle debolezze di AES-ECB e del padding e sulla proposta di migrazione alla cifratura v2.",
   "repo_url": "https://github.com/meshcore-dev/MeshCore/issues/259"
 }

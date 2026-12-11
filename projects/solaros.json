@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "ESP32 pocket-terminal OS with a MeshCore companion job over a local LoRa radio or a BLE-paired node.",
+  "description_it": "Sistema operativo per terminale tascabile ESP32 con funzione companion MeshCore tramite radio LoRa locale o nodo associato via BLE.",
   "repo_url": "https://github.com/nilseuropa/solar_os"
 }

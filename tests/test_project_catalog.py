@@ -78,3 +78,9 @@ def test_catalog_rejects_duplicate_urls(tmp_path):
     write_project(tmp_path, "second", website_url="https://example.com/project/")
     with pytest.raises(ValueError, match=r"second\.json: duplicate project URL .*first\.json"):
         load_catalog(tmp_path)
+
+
+def test_catalog_rejects_empty_italian_description(tmp_path):
+    write_project(tmp_path, "empty", website_url="https://example.com", description_it="")
+    with pytest.raises(ValueError, match=r"empty\.json: \$\.description_it"):
+        load_catalog(tmp_path)

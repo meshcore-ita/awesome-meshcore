@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Hardened Android client, no Google Play Services required.",
+  "description_it": "Client Android rinforzato, senza bisogno dei Google Play Services.",
   "repo_url": "https://github.com/thatSFguy/meshcore-mobile-app"
 }

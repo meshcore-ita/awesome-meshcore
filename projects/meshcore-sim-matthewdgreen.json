@@ -2,5 +2,6 @@
   "name": "meshcore_sim",
   "category": "Packet Analysis",
   "description": "Discrete-event simulator running real firmware routing logic.",
+  "description_it": "Simulatore a eventi discreti che esegue la vera logica di routing del firmware.",
   "repo_url": "https://github.com/matthewdgreen/meshcore_sim"
 }

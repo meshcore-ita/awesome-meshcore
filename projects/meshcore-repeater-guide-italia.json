@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "Italy",
   "description": "Italian CLI guide for repeaters on the national mesh, with the regional scope tree and a command wizard.",
+  "description_it": "Guida CLI in italiano per i repeater della mesh nazionale, con l'albero degli scope regionali e un wizard per i comandi.",
   "repo_url": "https://codeberg.org/3yte/meshcore-italia"
 }

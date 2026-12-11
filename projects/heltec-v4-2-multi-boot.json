@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Boot selector that switches between MeshCore, Meshtastic and RNode images.",
+  "description_it": "Selettore di avvio che passa tra immagini MeshCore, Meshtastic e RNode.",
   "repo_url": "https://github.com/Finmacjones/HeltecV4.2MultiBoot"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Editable uMap of regions, mainly Germany.",
+  "description_it": "uMap modificabile delle regioni, principalmente della Germania.",
   "website_url": "https://umap.openstreetmap.de/en/map/meshcore-defyi_130650"
 }

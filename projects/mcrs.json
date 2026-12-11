@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Protocol-compatible MeshCore repeater firmware rewritten in Rust with Embassy.",
+  "description_it": "Firmware repeater compatibile con il protocollo MeshCore, riscritto in Rust con Embassy.",
   "repo_url": "https://github.com/neilalexander/mcrs"
 }

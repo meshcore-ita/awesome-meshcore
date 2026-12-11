@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Builds and downloads firmware images for supported boards.",
+  "description_it": "Compila e scarica immagini firmware per le schede supportate.",
   "website_url": "https://mcimages.weebl.me/"
 }

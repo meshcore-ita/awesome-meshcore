@@ -2,5 +2,6 @@
   "name": "MeshCore Web Key Generator",
   "category": "Utilities",
   "description": "Browser-only Ed25519 key generator with custom public-key prefixes.",
+  "description_it": "Generatore di chiavi Ed25519 interamente nel browser, con prefissi personalizzati della chiave pubblica.",
   "repo_url": "https://github.com/agessaman/meshcore-web-keygen"
 }

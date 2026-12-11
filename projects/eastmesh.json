@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "MQTT repeater and WiFi companion builds with prebuilt releases.",
+  "description_it": "Build di repeater MQTT e companion WiFi con release precompilate.",
   "repo_url": "https://github.com/xJARiD/MeshCore-EastMesh"
 }

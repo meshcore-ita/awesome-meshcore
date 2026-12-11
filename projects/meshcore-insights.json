@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Desktop dashboard with live maps, telemetry analysis and remote node management.",
+  "description_it": "Dashboard desktop con mappe in tempo reale, analisi della telemetria e gestione remota dei nodi.",
   "repo_url": "https://github.com/BomBefok/MeshcoreInsights"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Belgian map with network stats and a configurator.",
+  "description_it": "Mappa belga con statistiche di rete e un configuratore.",
   "website_url": "https://meshmap.radio-actief.be/"
 }

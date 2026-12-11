@@ -2,5 +2,6 @@
   "name": "Austin Mesh setup guide",
   "category": "Guides and Learning",
   "description": "Beginner-friendly local setup.",
+  "description_it": "Configurazione locale adatta ai principianti.",
   "website_url": "https://www.austinmesh.org/join/meshcore-setup/"
 }

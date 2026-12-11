@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Qt6 and Python desktop client.",
+  "description_it": "Client desktop in Qt6 e Python.",
   "repo_url": "https://github.com/bliksemlabs/PyMeshCoreGUI"
 }

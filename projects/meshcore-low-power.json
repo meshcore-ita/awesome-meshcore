@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Deep-sleep Heltec V3/V4 builds with BLE, USB and WiFi in one image.",
+  "description_it": "Build in deep sleep per Heltec V3/V4 con BLE, USB e WiFi in un'unica immagine.",
   "repo_url": "https://github.com/dt267/MeshCore-Low-Power-Firmware"
 }

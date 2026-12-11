@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "On-device UI making a companion radio usable without a paired phone.",
+  "description_it": "Interfaccia sul dispositivo che rende utilizzabile una radio companion senza telefono associato.",
   "repo_url": "https://github.com/burakcan/MeshCore-mishmesh"
 }

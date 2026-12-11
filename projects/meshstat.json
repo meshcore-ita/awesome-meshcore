@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Live packet visualisation, node tracking, channel decryption and route analysis.",
+  "description_it": "Visualizzazione dei pacchetti in tempo reale, tracciamento dei nodi, decifratura dei canali e analisi dei percorsi.",
   "website_url": "https://meshstat.com/"
 }

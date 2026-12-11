@@ -2,5 +2,6 @@
   "name": "meshcore-decoder",
   "category": "Packet Analysis",
   "description": "TypeScript packet decoder with full cryptographic support.",
+  "description_it": "Decoder di pacchetti in TypeScript con supporto crittografico completo.",
   "repo_url": "https://github.com/michaelhart/meshcore-decoder"
 }

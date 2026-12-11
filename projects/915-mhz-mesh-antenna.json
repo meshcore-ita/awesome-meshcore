@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Stacked collinear antenna with simulation files and build dimensions.",
+  "description_it": "Antenna collineare impilata con file di simulazione e misure di costruzione.",
   "repo_url": "https://github.com/ellisgl/915-mesh-antenna"
 }

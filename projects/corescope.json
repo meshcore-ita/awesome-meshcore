@@ -2,5 +2,6 @@
   "name": "CoreScope",
   "category": "Packet Analysis",
   "description": "Live packet visualisation with replay and channel decryption.",
+  "description_it": "Visualizzazione dei pacchetti in tempo reale con replay e decifratura dei canali.",
   "repo_url": "https://github.com/OKI-Mesh/CoreScope"
 }

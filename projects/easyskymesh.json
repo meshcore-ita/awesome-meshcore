@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Power-saving fork for ultra-low-power repeater and sensor deployments.",
+  "description_it": "Fork a risparmio energetico per installazioni di repeater e sensori a bassissimo consumo.",
   "repo_url": "https://github.com/IoTThinks/EasySkyMesh"
 }

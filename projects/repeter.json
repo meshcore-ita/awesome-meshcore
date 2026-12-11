@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Bremen repeater board with Gerbers, schematics, BOM and STEP model.",
+  "description_it": "Scheda repeater di Brema con Gerber, schemi, BOM e modello STEP.",
   "repo_url": "https://github.com/robrec/MeshCoreRepeater-RePeter"
 }

@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "Supported Devices",
   "description": "Community list of compatible boards and chipsets.",
+  "description_it": "Elenco della community di schede e chipset compatibili.",
   "website_url": "https://wiki.meshamerica.com/books/meshcore/page/supported-hardware-for-meshcore"
 }

@@ -2,5 +2,6 @@
   "name": "MeshExplorer",
   "category": "Self-Hosted Dashboards",
   "description": "Real-time map, chat client and packet analysis.",
+  "description_it": "Mappa in tempo reale, client di chat e analisi dei pacchetti.",
   "repo_url": "https://github.com/ajvpot/meshexplorer"
 }

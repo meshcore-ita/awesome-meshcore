@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "United Kingdom",
   "description": "Ipswich hub with CoreScope dashboards and MQTT services.",
+  "description_it": "Hub di Ipswich con dashboard CoreScope e servizi MQTT.",
   "website_url": "https://ipnt.uk/"
 }

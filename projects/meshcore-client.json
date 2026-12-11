@@ -2,5 +2,6 @@
   "name": "meshcore_client",
   "category": "Libraries and SDKs",
   "description": "Flutter and Dart implementation of the BLE companion protocol.",
+  "description_it": "Implementazione in Flutter e Dart del protocollo BLE companion.",
   "repo_url": "https://github.com/dz0ny/meshcore_client"
 }

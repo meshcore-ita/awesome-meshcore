@@ -17,6 +17,8 @@ Add a `subcategory` when the category is split into groups, and reuse an existin
 
 Proprietary projects set `"closed_source": true`. Leave it out for open source.
 
+The catalog switches to Italian for Italian-language browsers. Add a `description_it` with the Italian translation if you can; a machine translation is fine. If you leave it out, a maintainer adds one, and until then the English description is shown.
+
 ## Where can people find it?
 
 Include at least one of these links, or both if you have them:

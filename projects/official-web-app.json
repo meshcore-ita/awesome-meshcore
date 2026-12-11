@@ -3,6 +3,7 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Browser build of the official companion app.",
+  "description_it": "Versione per browser dell'app companion ufficiale.",
   "website_url": "https://app.meshcore.nz/",
   "closed_source": true
 }

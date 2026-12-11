@@ -2,5 +2,6 @@
   "name": "MeshCore BBS",
   "category": "Integrations and Bots",
   "description": "Store-and-forward bulletin board running on a companion radio.",
+  "description_it": "Bacheca store-and-forward eseguita su una radio companion.",
   "repo_url": "https://github.com/carsten-walther/MeshCore-BBS"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Cross-role firmware enhancements and optimisation.",
+  "description_it": "Miglioramenti e ottimizzazioni del firmware per tutti i ruoli.",
   "repo_url": "https://github.com/OffbandMesh/meshcore-firmware"
 }

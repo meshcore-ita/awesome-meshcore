@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Live CoreScope instance for the Icelandic network.",
+  "description_it": "Istanza CoreScope live per la rete islandese.",
   "website_url": "https://mc.flatuslifir.is/"
 }

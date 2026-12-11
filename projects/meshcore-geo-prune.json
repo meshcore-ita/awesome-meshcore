@@ -2,5 +2,6 @@
   "name": "MeshCore Geo Prune",
   "category": "Utilities",
   "description": "Browser tool that cleans the contact list with a geofence.",
+  "description_it": "Strumento da browser che ripulisce la lista contatti tramite un geofence.",
   "website_url": "https://static.pixelentry.de/meshcore/geo-prune/"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Dutch network coverage.",
+  "description_it": "Copertura della rete olandese.",
   "website_url": "https://localmesh.nl/en/map/"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Tracker firmware with canned messages, Morse entry and audible alerts.",
+  "description_it": "Firmware per tracker con messaggi predefiniti, inserimento in Morse e avvisi acustici.",
   "repo_url": "https://github.com/mtoolstec/TapTapFW"
 }

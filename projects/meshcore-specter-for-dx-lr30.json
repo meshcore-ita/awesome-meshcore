@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Native C++ flood repeater firmware for the cheap STM32F103 + SX1262 DX-LR30 board.",
+  "description_it": "Firmware flood repeater nativo in C++ per l'economica scheda DX-LR30 con STM32F103 + SX1262.",
   "repo_url": "https://github.com/MaliosDark/meshcore-specter-dx-lr30"
 }

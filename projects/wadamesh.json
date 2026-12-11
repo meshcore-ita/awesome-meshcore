@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Touch-UI LVGL firmware for T-Deck and Heltec V4 TFT.",
+  "description_it": "Firmware LVGL con interfaccia touch per T-Deck e Heltec V4 TFT.",
   "repo_url": "https://github.com/ALLFATHER-BV/wadamesh"
 }

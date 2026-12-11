@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Retro-themed companion firmware with on-screen keyboard and hardware navigation.",
+  "description_it": "Firmware companion in stile retrò con tastiera a schermo e navigazione tramite tasti fisici.",
   "repo_url": "https://github.com/dabeani/meshcoreterm"
 }

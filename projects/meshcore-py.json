@@ -2,5 +2,6 @@
   "name": "meshcore_py",
   "category": "Libraries and SDKs",
   "description": "Official Python bindings over serial, BLE and TCP.",
+  "description_it": "Binding Python ufficiali via seriale, BLE e TCP.",
   "repo_url": "https://github.com/meshcore-dev/meshcore_py"
 }

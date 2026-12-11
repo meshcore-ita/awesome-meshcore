@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "RF propagation and link analysis tool for LoRa mesh networks.",
+  "description_it": "Strumento di analisi della propagazione RF e dei collegamenti per reti mesh LoRa.",
   "website_url": "https://meshrf.net/"
 }

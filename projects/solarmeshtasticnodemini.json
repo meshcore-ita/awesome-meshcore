@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Miniaturised 37×47mm solar node compatible with MeshCore and Meshtastic.",
+  "description_it": "Nodo solare miniaturizzato da 37×47mm compatibile con MeshCore e Meshtastic.",
   "repo_url": "https://github.com/h0lad/SolarMeshtasticNodeMini"
 }

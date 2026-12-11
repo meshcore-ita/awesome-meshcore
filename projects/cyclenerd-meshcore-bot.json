@@ -2,5 +2,6 @@
   "name": "Cyclenerd MeshCore Bot",
   "category": "Integrations and Bots",
   "description": "Node.js command bot with scheduled repeater status collection.",
+  "description_it": "Bot di comandi in Node.js con raccolta pianificata dello stato dei repeater.",
   "repo_url": "https://github.com/Cyclenerd/meshcore-bot"
 }

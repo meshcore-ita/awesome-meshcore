@@ -3,6 +3,7 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "PWA for mapping MeshCore LoRa coverage with optional cloud ingestion.",
+  "description_it": "PWA per mappare la copertura LoRa di MeshCore con caricamento opzionale sul cloud.",
   "website_url": "https://mesh-utility.org/",
   "closed_source": true
 }

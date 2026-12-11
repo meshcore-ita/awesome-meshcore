@@ -2,5 +2,6 @@
   "name": "The FAQ",
   "category": "Official Resources",
   "description": "Official answers on setup, roles and radio settings.",
+  "description_it": "Risposte ufficiali su configurazione, ruoli e impostazioni radio.",
   "repo_url": "https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md"
 }

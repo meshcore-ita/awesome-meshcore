@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Onboard WiFi, NTP and JWT-authenticated MQTT packet-logging firmware, no Raspberry Pi required.",
+  "description_it": "Firmware con WiFi integrato, NTP e logging dei pacchetti via MQTT con autenticazione JWT, senza bisogno di Raspberry Pi.",
   "repo_url": "https://github.com/agessaman/MeshCore/tree/mqtt-bridge-implementation"
 }

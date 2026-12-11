@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "Serbia",
   "description": "Serbian-language node registry and live map for the regional MeshCore network.",
+  "description_it": "Registro dei nodi e mappa live in lingua serba per la rete MeshCore regionale.",
   "website_url": "https://meshcore.rs/"
 }

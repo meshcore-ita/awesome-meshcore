@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Other Platforms",
   "description": "Commodore 64 chat client over a SwiftLink-compatible serial cartridge.",
+  "description_it": "Client di chat per Commodore 64 tramite cartuccia seriale compatibile SwiftLink.",
   "repo_url": "https://github.com/swannman/meshcore64"
 }

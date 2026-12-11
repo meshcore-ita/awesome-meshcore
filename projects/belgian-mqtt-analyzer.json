@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "CoreScope instance for Belgian traffic.",
+  "description_it": "Istanza CoreScope per il traffico belga.",
   "website_url": "https://analyzer.on8ar.eu/"
 }

@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Open-source Android configurator for MeshCore and ZephCore LoRa repeaters via USB OTG and BLE-OTA remote admin, with ZephCore packet filters, JSON backups and offline maps.",
+  "description_it": "Configuratore Android open source per repeater LoRa MeshCore e ZephCore tramite USB OTG e amministrazione remota BLE-OTA, con filtri dei pacchetti ZephCore, backup JSON e mappe offline.",
   "repo_url": "https://github.com/meshchosei/meshchosei"
 }

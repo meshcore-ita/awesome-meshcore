@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Native desktop client over BLE, no firmware changes required.",
+  "description_it": "Client desktop nativo via BLE, senza modifiche al firmware.",
   "repo_url": "https://github.com/pe1hvh/meshcore-gui"
 }

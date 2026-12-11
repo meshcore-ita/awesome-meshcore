@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Self-hosted web client with signal diagnostics, antenna placement mode and signed channel posts against name spoofing.",
+  "description_it": "Client web self-hosted con diagnostica del segnale, modalità di posizionamento dell'antenna e post firmati nei canali contro lo spoofing dei nomi.",
   "repo_url": "https://github.com/edleeman17/meshcore-companion"
 }

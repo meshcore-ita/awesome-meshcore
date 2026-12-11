@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Terminal chat client with persistent history and regional presets.",
+  "description_it": "Client di chat da terminale con cronologia persistente e preset regionali.",
   "repo_url": "https://github.com/guax/tui-meshcore"
 }

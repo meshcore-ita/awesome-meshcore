@@ -2,5 +2,6 @@
   "name": "meshcore-tcp-mux",
   "category": "Utilities",
   "description": "Share one upstream MeshCore TCP companion with multiple downstream clients.",
+  "description_it": "Condivide un unico companion TCP MeshCore a monte con più client a valle.",
   "repo_url": "https://github.com/compumike/meshcore-tcp-mux"
 }

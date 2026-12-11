@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "iOS and Apple",
   "description": "SwiftUI companion app for Apple platforms.",
+  "description_it": "App companion in SwiftUI per piattaforme Apple.",
   "repo_url": "https://github.com/mbedworth/PommeCore"
 }

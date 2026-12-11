@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "European repeater and room server coverage.",
+  "description_it": "Copertura europea di repeater e room server.",
   "website_url": "https://meshcoreeurope.org/en/map/"
 }

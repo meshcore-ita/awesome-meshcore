@@ -2,5 +2,6 @@
   "name": "meshcoretomqtt",
   "category": "Integrations and Bots",
   "description": "Publishes debug and packet capture output to MQTT.",
+  "description_it": "Pubblica su MQTT l'output di debug e di cattura dei pacchetti.",
   "repo_url": "https://github.com/Cisien/meshcoretomqtt"
 }

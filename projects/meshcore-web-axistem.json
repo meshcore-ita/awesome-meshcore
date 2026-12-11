@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Docker-ready browser build of the companion app over BLE or USB.",
+  "description_it": "Build per browser dell'app companion, pronta per Docker, via BLE o USB.",
   "repo_url": "https://github.com/aXistem-dev/meshcore-web"
 }

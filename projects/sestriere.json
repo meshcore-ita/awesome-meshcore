@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Other Platforms",
   "description": "Native Haiku OS client with maps, packet analysis and repeater administration.",
+  "description_it": "Client nativo per Haiku OS con mappe, analisi dei pacchetti e amministrazione dei repeater.",
   "repo_url": "https://github.com/atomozero/Sestriere"
 }

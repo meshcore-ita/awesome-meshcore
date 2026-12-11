@@ -2,5 +2,6 @@
   "name": "MeshCore Wardrive Map (Docker)",
   "category": "Self-Hosted Dashboards",
   "description": "Self-hosted SQLite-backed wardriving coverage map with no cloud dependency.",
+  "description_it": "Mappa di copertura wardriving self-hosted basata su SQLite, senza dipendenze dal cloud.",
   "repo_url": "https://github.com/mintylinux/meshwar-map-docker"
 }

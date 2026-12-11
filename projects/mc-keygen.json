@@ -2,5 +2,6 @@
   "name": "mc-keygen",
   "category": "Utilities",
   "description": "Rust vanity Ed25519 key generator with CUDA or Metal acceleration.",
+  "description_it": "Generatore di chiavi Ed25519 vanity in Rust con accelerazione CUDA o Metal.",
   "repo_url": "https://github.com/samschlegel/mc-keygen"
 }

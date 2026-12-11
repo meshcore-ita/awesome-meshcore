@@ -2,5 +2,6 @@
   "name": "MeshCoreCompanion",
   "category": "Libraries and SDKs",
   "description": "Portable C99 companion protocol library with an Arduino C++ wrapper.",
+  "description_it": "Libreria portabile in C99 per il protocollo companion, con wrapper C++ per Arduino.",
   "repo_url": "https://github.com/SH3D/meshcore_c"
 }

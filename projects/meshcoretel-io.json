@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Public telemetry with a live packet map, propagation trees, link load and wardrive coverage.",
+  "description_it": "Telemetria pubblica con mappa dei pacchetti in tempo reale, alberi di propagazione, carico dei link e copertura wardrive.",
   "website_url": "https://meshcoretel.io/"
 }

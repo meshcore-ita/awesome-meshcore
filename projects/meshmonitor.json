@@ -2,5 +2,6 @@
   "name": "MeshMonitor",
   "category": "Self-Hosted Dashboards",
   "description": "Self-hosted multi-protocol dashboard with maps, telemetry and automation.",
+  "description_it": "Dashboard self-hosted multiprotocollo con mappe, telemetria e automazioni.",
   "website_url": "https://meshmonitor.org/"
 }

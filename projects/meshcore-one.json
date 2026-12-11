@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "iOS and Apple",
   "description": "Native Swift client for iOS, iPadOS and macOS.",
+  "description_it": "Client nativo in Swift per iOS, iPadOS e macOS.",
   "repo_url": "https://github.com/Avi0n/MeshCoreOne"
 }

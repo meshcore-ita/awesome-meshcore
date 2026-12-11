@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Network simulator running real firmware against a sample-accurate LoRa channel and real terrain.",
+  "description_it": "Simulatore di rete che esegue firmware reale su un canale LoRa accurato al campione e terreno reale.",
   "repo_url": "https://github.com/MeshBench/meshbench"
 }

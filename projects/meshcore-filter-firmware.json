@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Repeater fork with remotely configurable drop and forward rules, per-rule throttling and advert rate limiting.",
+  "description_it": "Fork per repeater con regole di scarto e inoltro configurabili da remoto, throttling per regola e limitazione della frequenza degli advert.",
   "repo_url": "https://github.com/jhuebert/MeshCore"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Dual-boot loader keeping MeshCore and Meshtastic in separate ESP32 partitions.",
+  "description_it": "Loader dual-boot che mantiene MeshCore e Meshtastic in partizioni ESP32 separate.",
   "repo_url": "https://github.com/eliahreeves/mesh-loader"
 }

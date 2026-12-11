@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Launcher-style touch UI for the T-Deck with maps and over-the-air updates.",
+  "description_it": "Interfaccia touch in stile launcher per T-Deck con mappe e aggiornamenti over-the-air.",
   "repo_url": "https://github.com/hermes-gadget/SigurdOS-tdeck"
 }

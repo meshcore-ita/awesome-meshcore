@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Portuguese-translated CoreScope instance for the Brazilian network, with live packet map and node tracking.",
+  "description_it": "Istanza CoreScope tradotta in portoghese per la rete brasiliana, con mappa dei pacchetti in tempo reale e tracciamento dei nodi.",
   "website_url": "https://meshcore.com.br/corescope/"
 }

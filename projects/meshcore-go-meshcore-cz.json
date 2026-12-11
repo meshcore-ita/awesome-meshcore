@@ -2,5 +2,6 @@
   "name": "meshcore-go (meshcore-cz)",
   "category": "Libraries and SDKs",
   "description": "Transport-independent Go SDK over serial, BLE and TCP.",
+  "description_it": "SDK Go indipendente dal trasporto, su seriale, BLE e TCP.",
   "repo_url": "https://github.com/meshcore-cz/meshcore-go"
 }

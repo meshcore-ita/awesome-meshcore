@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Lightweight communicator firmware for the T-Deck Plus and T-Watch Ultra.",
+  "description_it": "Firmware di comunicazione leggero per T-Deck Plus e T-Watch Ultra.",
   "repo_url": "https://github.com/laserir/MCLite"
 }

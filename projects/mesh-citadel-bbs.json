@@ -2,5 +2,6 @@
   "name": "Mesh-Citadel BBS",
   "category": "Integrations and Bots",
   "description": "Citadel-style BBS reachable over the mesh.",
+  "description_it": "BBS in stile Citadel raggiungibile tramite la mesh.",
   "repo_url": "https://github.com/taedryn/mesh-citadel"
 }

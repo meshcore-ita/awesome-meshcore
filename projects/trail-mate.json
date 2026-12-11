@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Offline-first navigation handheld firmware with native MeshCore packet paths.",
+  "description_it": "Firmware per dispositivo portatile di navigazione offline-first con percorsi dei pacchetti MeshCore nativi.",
   "repo_url": "https://github.com/vicliu624/trail-mate"
 }

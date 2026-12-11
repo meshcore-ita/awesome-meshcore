@@ -2,5 +2,6 @@
   "name": "Mesh Health Check",
   "category": "Self-Hosted Dashboards",
   "description": "Scores real-world message reachability across MQTT-connected observers.",
+  "description_it": "Valuta la raggiungibilità reale dei messaggi tramite osservatori connessi via MQTT.",
   "repo_url": "https://github.com/yellowcooln/meshcore-health-check"
 }

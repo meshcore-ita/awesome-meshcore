@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Companion fork exposing USB, Bluetooth and TCP connectivity simultaneously.",
+  "description_it": "Fork companion che offre connettività USB, Bluetooth e TCP in contemporanea.",
   "repo_url": "https://github.com/ALLFATHER-BV/meshcomod"
 }

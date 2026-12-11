@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Terrain-aware repeater placement planning and topology analysis.",
+  "description_it": "Pianificazione del posizionamento dei repeater basata sul terreno e analisi della topologia.",
   "website_url": "https://map.meshomatic.net/"
 }

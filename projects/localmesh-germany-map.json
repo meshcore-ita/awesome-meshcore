@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "German coverage with repeater directory.",
+  "description_it": "Copertura tedesca con elenco dei repeater.",
   "website_url": "https://localmesh.de/karte/"
 }

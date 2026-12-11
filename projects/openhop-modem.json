@@ -2,5 +2,6 @@
   "name": "openHop Modem",
   "category": "Integrations and Bots",
   "description": "Turns an ESP32 or nRF52 SX1262 board into a dedicated LoRa modem for openHop Core.",
+  "description_it": "Trasforma una scheda ESP32 o nRF52 con SX1262 in un modem LoRa dedicato per openHop Core.",
   "repo_url": "https://github.com/openhop-dev/openhop_modem"
 }

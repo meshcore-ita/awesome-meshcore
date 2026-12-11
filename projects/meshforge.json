@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Cloud firmware builder and web flasher for LoRa mesh devices.",
+  "description_it": "Builder di firmware in cloud e web flasher per dispositivi mesh LoRa.",
   "repo_url": "https://github.com/MeshEnvy/mesh-forge"
 }

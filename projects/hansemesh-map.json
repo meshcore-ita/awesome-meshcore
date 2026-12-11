@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Northern Germany repeater status and coverage.",
+  "description_it": "Stato e copertura dei repeater nella Germania settentrionale.",
   "website_url": "https://hansemesh.de/netzwerk/karte/"
 }

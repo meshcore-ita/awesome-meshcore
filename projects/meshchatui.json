@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Textual terminal client for Linux with delivery confirmation over serial or BLE.",
+  "description_it": "Client da terminale Textual per Linux con conferma di consegna via seriale o BLE.",
   "repo_url": "https://github.com/g-d-j-evans/MeschaTUI"
 }

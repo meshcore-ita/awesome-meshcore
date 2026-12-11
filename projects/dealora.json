@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Genetic-algorithm antenna design tool for LoRa devices including MeshCore and Meshtastic.",
+  "description_it": "Strumento di progettazione di antenne basato su algoritmi genetici per dispositivi LoRa, inclusi MeshCore e Meshtastic.",
   "repo_url": "https://github.com/MarkSlusar/DEALORA"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Interactive Windows and Linux scripts for selecting, flashing and compiling releases.",
+  "description_it": "Script interattivi per Windows e Linux per selezionare, flashare e compilare le release.",
   "repo_url": "https://github.com/mikecarper/meshfirmware"
 }

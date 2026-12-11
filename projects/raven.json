@@ -2,5 +2,6 @@
   "name": "Raven",
   "category": "Integrations and Bots",
   "description": "Bridges AREDN mesh messages to MeshCore, Meshtastic and Winlink.",
+  "description_it": "Fa da ponte tra i messaggi della mesh AREDN e MeshCore, Meshtastic e Winlink.",
   "repo_url": "https://github.com/kn6plv/Raven"
 }

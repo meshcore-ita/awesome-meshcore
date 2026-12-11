@@ -2,5 +2,6 @@
   "name": "meshcore-bot",
   "category": "Integrations and Bots",
   "description": "Python bot with Discord and Telegram bridging plus web viewer.",
+  "description_it": "Bot in Python con bridge verso Discord e Telegram e visualizzatore web.",
   "repo_url": "https://github.com/agessaman/meshcore-bot"
 }

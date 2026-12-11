@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Flutter client forked from MeshCore Open with a pixel-art theme.",
+  "description_it": "Client Flutter derivato da MeshCore Open con tema pixel-art.",
   "repo_url": "https://github.com/hermes-gadget/SigurdOS-client"
 }

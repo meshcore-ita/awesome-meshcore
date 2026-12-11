@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "MeshCore Open fork with lossless image sending, built-in wardriving and text compression.",
+  "description_it": "Fork di MeshCore Open con invio di immagini lossless, wardriving integrato e compressione del testo.",
   "repo_url": "https://github.com/HDDen/meshcore-open"
 }

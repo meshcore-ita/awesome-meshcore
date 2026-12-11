@@ -3,6 +3,7 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Phone-like UI firmware for the LilyGo T-Deck and T-Deck Plus.",
+  "description_it": "Firmware con interfaccia in stile smartphone per LilyGo T-Deck e T-Deck Plus.",
   "website_url": "https://tdeck.ubnzeek.com/",
   "closed_source": true
 }

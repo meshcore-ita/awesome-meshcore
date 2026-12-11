@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Web UI for managing devices and chatting on the mesh.",
+  "description_it": "Interfaccia web per gestire i dispositivi e chattare sulla mesh.",
   "repo_url": "https://github.com/adradr/meshcore-webui"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Repeater configurator and region code lookup helpers.",
+  "description_it": "Configuratore per repeater e strumenti di ricerca dei codici regione.",
   "website_url": "https://meshcore.envoyage.io/"
 }

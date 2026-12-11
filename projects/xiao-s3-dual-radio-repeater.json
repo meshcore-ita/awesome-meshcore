@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Two-radio summit repeater with assembly guide and field test reports.",
+  "description_it": "Repeater d'alta quota a doppia radio con guida al montaggio e resoconti di test sul campo.",
   "repo_url": "https://github.com/bouyous/meshcore-xiao-s3-dual-radio-repeater"
 }

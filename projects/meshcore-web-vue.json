@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Early Vue web client, superseded by the official app.",
+  "description_it": "Primo client web in Vue, sostituito dall'app ufficiale.",
   "repo_url": "https://github.com/liamcottle/meshcore-web"
 }

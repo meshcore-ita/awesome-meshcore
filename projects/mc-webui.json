@@ -2,5 +2,6 @@
   "name": "mc-webui",
   "category": "Self-Hosted Dashboards",
   "description": "Flask web client with SQLite storage and Docker deployment.",
+  "description_it": "Client web Flask con archiviazione SQLite e deployment Docker.",
   "repo_url": "https://github.com/MarekWo/mc-webui"
 }

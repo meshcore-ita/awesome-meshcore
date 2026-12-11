@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Old-school terminal client for Linux and macOS.",
+  "description_it": "Client da terminale vecchia scuola per Linux e macOS.",
   "repo_url": "https://github.com/initsixdev/QTC"
 }

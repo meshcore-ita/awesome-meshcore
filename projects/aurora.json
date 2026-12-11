@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Standalone T-Deck firmware with contact management and BLE companion support.",
+  "description_it": "Firmware standalone per T-Deck con gestione dei contatti e supporto companion BLE.",
   "repo_url": "https://forge.hackers.town/Wrewdison/Aurora"
 }

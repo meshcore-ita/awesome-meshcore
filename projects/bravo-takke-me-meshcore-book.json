@@ -2,5 +2,6 @@
   "name": "Bravo.TAKKE.me MeshCore book",
   "category": "Guides and Learning",
   "description": "Traditional Chinese guide covering quick start, basic setup, firmware types and how MeshCore differs from Meshtastic.",
+  "description_it": "Guida in cinese tradizionale su avvio rapido, configurazione di base, tipi di firmware e differenze tra MeshCore e Meshtastic.",
   "website_url": "https://bravo.takke.me/books/meshcore"
 }

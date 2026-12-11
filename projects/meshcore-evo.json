@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Repeater-only fork for more robust networks. Archived since July 2026.",
+  "description_it": "Fork solo repeater per reti più robuste. Archiviato da luglio 2026.",
   "repo_url": "https://github.com/mattzzw/MeshCore-Evo"
 }

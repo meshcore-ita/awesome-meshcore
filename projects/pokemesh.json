@@ -2,5 +2,6 @@
   "name": "PokeMesh",
   "category": "Integrations and Bots",
   "description": "Collaborative Pokemon FireRed played through channel commands.",
+  "description_it": "Pokémon Rosso Fuoco collaborativo, giocato tramite comandi sul canale.",
   "repo_url": "https://github.com/IdreesInc/PokeMesh"
 }

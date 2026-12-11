@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "United States",
   "description": "Boston-area community behind the Boston MeshCore MQTT dashboard.",
+  "description_it": "Community dell'area di Boston che gestisce la dashboard MQTT Boston MeshCore.",
   "website_url": "https://bostonme.sh/"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Product fork of MeshCore built for a simple, dependable off-grid emergency link.",
+  "description_it": "Fork di prodotto di MeshCore pensato per un collegamento di emergenza off-grid semplice e affidabile.",
   "repo_url": "https://github.com/fiedoruk/biper-lora"
 }

@@ -2,5 +2,6 @@
   "name": "meshcore-cli",
   "category": "Libraries and SDKs",
   "description": "Official command line interface for nodes.",
+  "description_it": "Interfaccia a riga di comando ufficiale per i nodi.",
   "repo_url": "https://github.com/meshcore-dev/meshcore-cli"
 }

@@ -2,5 +2,6 @@
   "name": "meshpkt",
   "category": "Libraries and SDKs",
   "description": "Pure Go packet codec with identity cryptography and TypeScript WebAssembly bindings.",
+  "description_it": "Codec di pacchetti in puro Go con crittografia delle identità e binding TypeScript WebAssembly.",
   "repo_url": "https://github.com/meshcore-cz/meshpkt"
 }

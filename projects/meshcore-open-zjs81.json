@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Open-source Flutter client for mobile and desktop.",
+  "description_it": "Client open source in Flutter per mobile e desktop.",
   "repo_url": "https://github.com/zjs81/meshcore-open"
 }

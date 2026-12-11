@@ -2,5 +2,6 @@
   "name": "meshcore-packet-capture",
   "category": "Packet Analysis",
   "description": "Capture packets from a companion radio and publish to MQTT.",
+  "description_it": "Cattura i pacchetti da una radio companion e li pubblica su MQTT.",
   "repo_url": "https://github.com/agessaman/meshcore-packet-capture"
 }

@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Ground-up port of MeshCore from Arduino to the Zephyr RTOS.",
+  "description_it": "Port di MeshCore riscritto da zero, da Arduino al RTOS Zephyr.",
   "repo_url": "https://github.com/liquidraver/ZephCore"
 }

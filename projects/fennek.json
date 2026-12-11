@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "T-Deck Pro firmware adding music, audiobooks and eBooks alongside mesh chat.",
+  "description_it": "Firmware per T-Deck Pro che aggiunge musica, audiolibri ed eBook oltre alla chat mesh.",
   "repo_url": "https://github.com/danst0/fennek"
 }

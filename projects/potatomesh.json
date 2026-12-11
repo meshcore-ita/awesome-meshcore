@@ -2,5 +2,6 @@
   "name": "PotatoMesh",
   "category": "Self-Hosted Dashboards",
   "description": "Federated dashboard for local communities with remote ingestors and a public API.",
+  "description_it": "Dashboard federata per community locali con ingestor remoti e API pubblica.",
   "repo_url": "https://github.com/l5yth/potato-mesh"
 }

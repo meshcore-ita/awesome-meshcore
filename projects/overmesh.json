@@ -2,5 +2,6 @@
   "name": "OverMesh",
   "category": "Self-Hosted Dashboards",
   "description": "Self-hosted dashboard for MeshCore and Meshtastic.",
+  "description_it": "Dashboard self-hosted per MeshCore e Meshtastic.",
   "repo_url": "https://github.com/Slofi/overmesh"
 }

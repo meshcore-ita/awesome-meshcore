@@ -2,5 +2,6 @@
   "name": "MeshCore ESP-NOW Filtered Bridge",
   "category": "Integrations and Bots",
   "description": "MeshCore to ESP-NOW bridge with configurable packet filtering.",
+  "description_it": "Bridge da MeshCore a ESP-NOW con filtraggio dei pacchetti configurabile.",
   "repo_url": "https://github.com/Department-of-Mesh-Regional-Bridging/meshcore-esp-now-filtered-bridge"
 }

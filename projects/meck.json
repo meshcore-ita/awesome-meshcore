@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "BLE and WiFi companion fork for T-Deck Pro, T-Deck Max and T5 E-Paper S3 Pro.",
+  "description_it": "Fork companion BLE e WiFi per T-Deck Pro, T-Deck Max e T5 E-Paper S3 Pro.",
   "repo_url": "https://github.com/pelgraine/Meck"
 }

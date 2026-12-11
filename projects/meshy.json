@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "GTK4/libadwaita client for Linux and macOS.",
+  "description_it": "Client GTK4/libadwaita per Linux e macOS.",
   "repo_url": "https://codeberg.org/sesivany/meshy"
 }

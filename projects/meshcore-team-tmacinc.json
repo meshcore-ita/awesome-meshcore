@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Open-source cross-platform companion app for team and hunting-focused location tracking and messaging.",
+  "description_it": "App companion open source e multipiattaforma per messaggistica e tracciamento della posizione, pensata per squadre e caccia.",
   "repo_url": "https://github.com/tmacinc/MeshCore-TEAM"
 }

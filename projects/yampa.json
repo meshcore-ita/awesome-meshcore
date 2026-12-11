@@ -2,5 +2,6 @@
   "name": "YAMPA",
   "category": "Packet Analysis",
   "description": "Yet another MeshCore packet analyser.",
+  "description_it": "Ennesimo analizzatore di pacchetti MeshCore.",
   "repo_url": "https://github.com/guax/YAMPA"
 }

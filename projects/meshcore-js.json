@@ -2,5 +2,6 @@
   "name": "meshcore.js",
   "category": "Libraries and SDKs",
   "description": "Official JavaScript companion radio library.",
+  "description_it": "Libreria JavaScript ufficiale per companion radio.",
   "repo_url": "https://github.com/meshcore-dev/meshcore.js"
 }

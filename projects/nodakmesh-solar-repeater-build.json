@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Parts list, solar sizing, weatherproofing and configuration walkthrough.",
+  "description_it": "Lista dei componenti, dimensionamento solare, impermeabilizzazione e guida passo passo alla configurazione.",
   "website_url": "https://nodakmesh.org/blog/meshcore-solar-repeater-build"
 }

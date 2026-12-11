@@ -9,8 +9,9 @@
   <header>
     <p class="eyebrow"><a href="https://meshcore-ita.github.io/">MeshCore ITA</a> · Awesome MeshCore</p>
     <h1>Awesome MeshCore</h1>
-    <a class="contribute" href="https://github.com/meshcore-ita/awesome-meshcore/blob/main/CONTRIBUTING.md">Add a project ↗</a>
-    <p>Explore clients, firmware, tools, hardware, guides and communities for <a href="https://meshcore.io/">MeshCore</a>, secure text messaging over off-grid LoRa mesh radio.</p>
+    <a id="language" class="language" href="?lang=it" hreflang="it">Italiano</a>
+    <a id="contribute" class="contribute" href="https://github.com/meshcore-ita/awesome-meshcore/blob/main/CONTRIBUTING.md">Add a project ↗</a>
+    <p id="lede">Explore clients, firmware, tools, hardware, guides and communities for <a href="https://meshcore.io/">MeshCore</a>, secure text messaging over off-grid LoRa mesh radio.</p>
   </header>
   <section id="stats" class="stats" aria-label="Catalog summary"></section>
   <form id="filters" aria-label="Catalog filters">
@@ -18,15 +19,16 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
       <input id="q" type="search" aria-label="Search projects" placeholder="Search projects…">
     </label>
-    <label class="choice">Category<select id="category"><option value="">All</option></select></label>
-    <label class="choice" id="subcategory-field" hidden>Group<select id="subcategory"><option value="">All</option></select></label>
-    <label class="choice">Sort by<select id="sort"><option value="stars" selected>Stars</option><option value="az">Name</option></select></label>
+    <label class="choice"><span id="category-label">Category</span><select id="category"><option value="">All</option></select></label>
+    <label class="choice" id="subcategory-field" hidden><span id="subcategory-label">Group</span><select id="subcategory"><option value="">All</option></select></label>
+    <label class="choice"><span id="sort-label">Sort by</span><select id="sort"><option value="stars" selected>Stars</option><option value="az">Name</option></select></label>
   </form>
   <p id="star-note" hidden>No star counts in this build. Rebuild with <code>--github-metadata</code> to fetch them.</p>
+  <p id="translated-note" hidden></p>
   <p id="status" role="status">Loading projects…</p>
   <section id="results" class="grid" aria-label="Projects"></section>
 </main>
-<footer>Maintained by <a href="https://meshcore-ita.github.io/">MeshCore ITA</a> · <a href="https://github.com/meshcore-ita/awesome-meshcore">Source</a> · CC0</footer>
+<footer id="footer">Maintained by <a href="https://meshcore-ita.github.io/">MeshCore ITA</a> · <a href="https://github.com/meshcore-ita/awesome-meshcore">Source</a> · CC0</footer>
 <dialog id="preview" aria-labelledby="preview-name">
   <form method="dialog"><strong id="preview-name"></strong><button aria-label="Close preview" autofocus>×</button></form>
   <img alt="">

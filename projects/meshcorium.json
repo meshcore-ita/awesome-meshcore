@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Self-hosted client with a local web interface and hybrid contact system.",
+  "description_it": "Client self-hosted con interfaccia web locale e sistema di contatti ibrido.",
   "repo_url": "https://github.com/PEG4TRON/MeshCorium"
 }

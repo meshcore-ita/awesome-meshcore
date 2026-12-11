@@ -2,5 +2,6 @@
   "name": "MeshCore Observer MQTT bridge docs",
   "category": "Guides and Learning",
   "description": "Setting up repeaters to uplink packet data to multiple MQTT brokers.",
+  "description_it": "Configurazione dei repeater per inviare i dati dei pacchetti a più broker MQTT.",
   "website_url": "https://observer.gessaman.com/docs"
 }

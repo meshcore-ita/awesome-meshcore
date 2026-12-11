@@ -3,6 +3,7 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Android coverage mapping and wardriving app.",
+  "description_it": "App Android per la mappatura della copertura e il wardriving.",
   "website_url": "https://play.google.com/store/apps/details?id=net.meshmapper.app",
   "closed_source": true
 }

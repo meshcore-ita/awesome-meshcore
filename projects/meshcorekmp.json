@@ -2,5 +2,6 @@
   "name": "MeshCoreKmp",
   "category": "Libraries and SDKs",
   "description": "Kotlin Multiplatform library for BLE companion nodes.",
+  "description_it": "Libreria Kotlin Multiplatform per nodi companion BLE.",
   "repo_url": "https://github.com/Wavesonics/MeshCoreKmp"
 }

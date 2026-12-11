@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Prebuilt builds for the LilyGo T-Beam 1 Watt.",
+  "description_it": "Build precompilate per il LilyGo T-Beam 1 Watt.",
   "repo_url": "https://github.com/mintylinux/Meshcore-T-beam-1W-Firmware"
 }

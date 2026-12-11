@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Crowdsourced coverage mapping with companion wardriving apps.",
+  "description_it": "Mappatura collaborativa della copertura con app companion per il wardriving.",
   "website_url": "https://mapme.sh/"
 }

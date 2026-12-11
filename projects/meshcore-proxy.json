@@ -2,5 +2,6 @@
   "name": "MeshCore Proxy",
   "category": "Utilities",
   "description": "TCP proxy exposing a locally connected companion radio to remote clients.",
+  "description_it": "Proxy TCP che espone a client remoti una radio companion collegata in locale.",
   "repo_url": "https://github.com/rgregg/meshcore-proxy"
 }

@@ -2,5 +2,6 @@
   "name": "MeshBBS",
   "category": "Integrations and Bots",
   "description": "Bulletin board system with public boards and private messages over MeshCore.",
+  "description_it": "Bulletin board system con bacheche pubbliche e messaggi privati su MeshCore.",
   "repo_url": "https://github.com/atomozero/MeshBBS"
 }

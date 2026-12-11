@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Qt6/QML desktop companion with BLE/serial, map and RX log.",
+  "description_it": "Companion desktop in Qt6/QML con BLE/seriale, mappa e log RX.",
   "repo_url": "https://github.com/FelixvdDonk/QMeshcoreApp"
 }

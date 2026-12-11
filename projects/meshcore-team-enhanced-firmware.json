@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Autonomous tracker fork adding team GPS tracking and smart forwarding control.",
+  "description_it": "Fork per tracker autonomi che aggiunge tracciamento GPS della squadra e controllo intelligente dell'inoltro.",
   "repo_url": "https://github.com/tmacinc/MeshCore"
 }

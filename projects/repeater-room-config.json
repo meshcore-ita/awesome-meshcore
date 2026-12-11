@@ -2,5 +2,6 @@
   "name": "Repeater/Room Config",
   "category": "Official Resources",
   "description": "Official browser-based USB configuration tool for repeaters and room servers.",
+  "description_it": "Tool ufficiale di configurazione via USB da browser per repeater e room server.",
   "website_url": "https://config.meshcore.io/"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Desktop planner with terrain-aware propagation, hardware selection and bill of materials.",
+  "description_it": "Planner desktop con propagazione basata sul terreno, selezione dell'hardware e distinta dei materiali.",
   "repo_url": "https://github.com/PapaSierra555/MeshCommunityPlanner"
 }

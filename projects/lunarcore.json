@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Multi-protocol ESP32-S3 firmware combining MeshCore, Meshtastic and RNode/KISS.",
+  "description_it": "Firmware multiprotocollo per ESP32-S3 che combina MeshCore, Meshtastic e RNode/KISS.",
   "repo_url": "https://github.com/STCisGOOD/lunarcore"
 }

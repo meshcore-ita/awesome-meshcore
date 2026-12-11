@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Polish clients, repeaters, room servers and sensors.",
+  "description_it": "Client, repeater, room server e sensori polacchi.",
   "website_url": "https://mapa.meshcorepolska.org/"
 }

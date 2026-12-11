@@ -2,5 +2,6 @@
   "name": "Akita Meshtastic Meshcore Bridge",
   "category": "Integrations and Bots",
   "description": "Bidirectional bridge between Meshtastic and MeshCore over serial or MQTT.",
+  "description_it": "Bridge bidirezionale tra Meshtastic e MeshCore via seriale o MQTT.",
   "repo_url": "https://github.com/AkitaEngineering/Akita-Meshtastic-Meshcore-Bridge"
 }

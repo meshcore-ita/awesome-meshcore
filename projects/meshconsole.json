@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Web",
   "description": "Web interface and CLI for MeshCore and Meshtastic devices.",
+  "description_it": "Interfaccia web e CLI per dispositivi MeshCore e Meshtastic.",
   "repo_url": "https://github.com/m9wav/MeshConsole"
 }

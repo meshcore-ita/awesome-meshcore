@@ -2,5 +2,6 @@
   "name": "DevTrends MeshCore overview",
   "category": "Guides and Learning",
   "description": "Russian-language technical overview covering node roles, memory model and getting started.",
+  "description_it": "Panoramica tecnica in lingua russa su ruoli dei nodi, modello di memoria e primi passi.",
   "website_url": "https://devtrends.ru/c/meshcore-dev-meshcore"
 }

@@ -2,5 +2,6 @@
   "name": "Documentation",
   "category": "Official Resources",
   "description": "Official docs.",
+  "description_it": "Documentazione ufficiale.",
   "website_url": "https://docs.meshcore.io/"
 }

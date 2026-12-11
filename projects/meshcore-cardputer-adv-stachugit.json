@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Standalone TFT and keyboard interface for the Cardputer ADV.",
+  "description_it": "Interfaccia standalone con TFT e tastiera per il Cardputer ADV.",
   "repo_url": "https://github.com/Stachugit/MeshCore-Cardputer-ADV"
 }

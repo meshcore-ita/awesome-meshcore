@@ -2,5 +2,6 @@
   "name": "meshcore-packets-java",
   "category": "Libraries and SDKs",
   "description": "Java packet encoder and decoder.",
+  "description_it": "Encoder e decoder di pacchetti in Java.",
   "repo_url": "https://github.com/msmuenchen/meshcore-packets-java"
 }

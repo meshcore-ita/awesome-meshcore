@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Companion firmware fork adding offline GPS navigation and GPX export.",
+  "description_it": "Fork del firmware companion che aggiunge navigazione GPS offline ed esportazione GPX.",
   "repo_url": "https://github.com/MarekZegare4/MeshCore-Solo"
 }

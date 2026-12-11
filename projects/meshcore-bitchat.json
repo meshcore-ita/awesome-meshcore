@@ -2,5 +2,6 @@
   "name": "MeshCore-BitChat",
   "category": "Integrations and Bots",
   "description": "Experimental fork branch bridging Bitchat and MeshCore mesh messages.",
+  "description_it": "Branch sperimentale di un fork che fa da ponte tra i messaggi mesh di Bitchat e MeshCore.",
   "repo_url": "https://github.com/jooray/MeshCore-BitChat"
 }

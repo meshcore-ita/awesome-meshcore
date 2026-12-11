@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "Russia",
   "description": "Moscow network with a live telemetry map.",
+  "description_it": "Rete di Mosca con mappa della telemetria in tempo reale.",
   "website_url": "https://meshcoretel.ru/"
 }

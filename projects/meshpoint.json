@@ -2,5 +2,6 @@
   "name": "Meshpoint",
   "category": "Integrations and Bots",
   "description": "Raspberry Pi base station using an SX1302/SX1303 LoRa concentrator.",
+  "description_it": "Stazione base su Raspberry Pi con concentratore LoRa SX1302/SX1303.",
   "repo_url": "https://github.com/KMX415/meshpoint"
 }

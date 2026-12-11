@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Experimental Rust reimplementation for ESP32 with generated board builds.",
+  "description_it": "Reimplementazione sperimentale in Rust per ESP32 con build generate per le schede.",
   "repo_url": "https://github.com/kore-signet/chiyocore"
 }

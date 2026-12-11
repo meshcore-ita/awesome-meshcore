@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "On-device LVGL UI for MeshCore companion firmware on the LilyGo T-Deck and T-Deck Plus; BLE and WiFi companion clients keep working.",
+  "description_it": "Interfaccia LVGL sul dispositivo per il firmware companion MeshCore su LilyGo T-Deck e T-Deck Plus; i client companion BLE e WiFi continuano a funzionare.",
   "repo_url": "https://github.com/radek-sixi/sixi-tdeck-plus"
 }

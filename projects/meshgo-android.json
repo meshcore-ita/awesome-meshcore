@@ -3,6 +3,7 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Android off-grid messaging client.",
+  "description_it": "Client Android per la messaggistica off-grid.",
   "website_url": "https://play.google.com/store/apps/details?id=com.meshcore.meshgo",
   "closed_source": true
 }

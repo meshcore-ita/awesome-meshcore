@@ -2,5 +2,6 @@
   "name": "LoRa Mesh Atlas",
   "category": "Guides and Learning",
   "description": "Independent MeshCore and Meshtastic comparison guides with source-linked device references.",
+  "description_it": "Guide indipendenti di confronto tra MeshCore e Meshtastic, con riferimenti ai dispositivi corredati di fonti.",
   "website_url": "https://lorameshatlas.com/"
 }

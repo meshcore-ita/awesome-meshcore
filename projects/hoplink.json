@@ -2,5 +2,6 @@
   "name": "HopLink",
   "category": "Integrations and Bots",
   "description": "Bridge between MeshCore, Meshtastic and Discord.",
+  "description_it": "Bridge tra MeshCore, Meshtastic e Discord.",
   "repo_url": "https://github.com/A13xB0/hoplink"
 }

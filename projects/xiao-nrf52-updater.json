@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Updater firmware that flashes nearby nRF52 nodes over Bluetooth DFU.",
+  "description_it": "Firmware di aggiornamento che flasha i nodi nRF52 vicini tramite Bluetooth DFU.",
   "repo_url": "https://github.com/recrof/xiao_nrf52_updater"
 }

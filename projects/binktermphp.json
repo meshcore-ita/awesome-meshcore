@@ -2,5 +2,6 @@
   "name": "BinktermPHP",
   "category": "Integrations and Bots",
   "description": "Full BBS with web and telnet access, FidoNet and a MeshCore gateway.",
+  "description_it": "BBS completo con accesso web e telnet, FidoNet e un gateway MeshCore.",
   "repo_url": "https://github.com/awehttam/binkterm-php"
 }

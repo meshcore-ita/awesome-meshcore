@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "Supported Devices",
   "description": "Device guides for the UK emergency network.",
+  "description_it": "Guide ai dispositivi per la rete di emergenza britannica.",
   "website_url": "https://localmesh.co.uk/devices/"
 }

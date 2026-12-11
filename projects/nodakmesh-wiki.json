@@ -2,5 +2,6 @@
   "name": "NodakMesh wiki",
   "category": "Guides and Learning",
   "description": "Reference documentation and setup guides.",
+  "description_it": "Documentazione di riferimento e guide di configurazione.",
   "website_url": "https://nodakmesh.org/meshcore/wiki"
 }

@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Terrain-aware coverage mapping and simulator for repeater networks.",
+  "description_it": "Mappatura della copertura basata sul terreno e simulatore per reti di repeater.",
   "repo_url": "https://github.com/A13xB0/hopreach"
 }

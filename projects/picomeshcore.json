@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Other Platforms",
   "description": "MMBasic companion client for the Raspberry Pi Pico over UART.",
+  "description_it": "Client companion in MMBasic per Raspberry Pi Pico via UART.",
   "repo_url": "https://github.com/Vigoleis912/PicoMeshCore"
 }

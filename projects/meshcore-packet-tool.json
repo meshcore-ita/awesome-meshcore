@@ -2,5 +2,6 @@
   "name": "MeshCore Packet Tool",
   "category": "Packet Analysis",
   "description": "Browser workbench for inspecting, decoding and crafting packets.",
+  "description_it": "Banco di lavoro nel browser per ispezionare, decodificare e creare pacchetti.",
   "repo_url": "https://github.com/meshcore-cz/meshcore-packet-tool"
 }

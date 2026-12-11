@@ -2,5 +2,6 @@
   "name": "MeshCore Europe repeater guide",
   "category": "Guides and Learning",
   "description": "Repeater deployment walkthrough.",
+  "description_it": "Guida passo passo all'installazione di un repeater.",
   "website_url": "https://meshcoreeurope.org/en/repeater-guide/"
 }

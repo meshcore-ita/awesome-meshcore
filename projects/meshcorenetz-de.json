@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "German overview of open-channel messages with observer and hop counts.",
+  "description_it": "Panoramica in tedesco dei messaggi sui canali aperti, con observer e numero di hop.",
   "website_url": "https://analyzer.meshcorenetz.de/"
 }

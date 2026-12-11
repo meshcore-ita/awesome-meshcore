@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Mobile and solar nodes with OpenSCAD enclosures, STL files and BOMs.",
+  "description_it": "Nodi mobili e solari con case OpenSCAD, file STL e distinte dei materiali.",
   "repo_url": "https://github.com/hotwolf/LoRaMeshNodes"
 }

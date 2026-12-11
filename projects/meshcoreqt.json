@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Qt desktop client.",
+  "description_it": "Client desktop in Qt.",
   "repo_url": "https://github.com/zhrkvl/MeshCoreQt"
 }

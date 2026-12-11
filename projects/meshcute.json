@@ -2,5 +2,6 @@
   "name": "MeshCute",
   "category": "Packet Analysis",
   "description": "Portable BLE, Wi-Fi and receive-only LoRa scanner for the M5Stack Cardputer Adv.",
+  "description_it": "Scanner portatile BLE, Wi-Fi e LoRa in sola ricezione per M5Stack Cardputer Adv.",
   "repo_url": "https://github.com/MadScientistCH/meshcute"
 }

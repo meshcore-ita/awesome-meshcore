@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Zephyr firmware for Seeed XIAO boards that carries firmware bundles to unreachable repeaters by drone or on foot and flashes them over BLE DFU, with a PWA web client.",
+  "description_it": "Firmware Zephyr per schede Seeed XIAO che trasporta pacchetti firmware verso repeater irraggiungibili via drone o a piedi e li installa tramite BLE DFU, con un client web PWA.",
   "repo_url": "https://github.com/recrof/drone_meshcore_updater"
 }

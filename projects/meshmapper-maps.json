@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Wardriving coverage platform with regional instances and an open API.",
+  "description_it": "Piattaforma di copertura da wardriving con istanze regionali e API aperta.",
   "website_url": "https://meshmapper.net/"
 }

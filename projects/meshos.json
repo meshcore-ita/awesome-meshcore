@@ -3,6 +3,7 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Standalone firmware and companion app suite for the Elecrow ThinkNode M9 and LilyGo T-Deck, distributed as APK and firmware releases.",
+  "description_it": "Suite di firmware standalone e app companion per Elecrow ThinkNode M9 e LilyGo T-Deck, distribuita come APK e release firmware.",
   "repo_url": "https://github.com/andymux/meshos-releases",
   "closed_source": true
 }

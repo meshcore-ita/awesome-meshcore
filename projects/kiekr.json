@@ -3,6 +3,7 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Android and iOS community toolbox app.",
+  "description_it": "App toolbox della community per Android e iOS.",
   "website_url": "https://kiekr.app/",
   "closed_source": true
 }

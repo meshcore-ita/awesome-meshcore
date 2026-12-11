@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "Italy",
   "description": "Italian-language documentation: setup guide, the shared Italian radio preset, hardware, CLI reference, troubleshooting, FAQ and glossary.",
+  "description_it": "Documentazione in italiano: guida all'installazione, preset radio italiano condiviso, hardware, riferimento CLI, risoluzione problemi, FAQ e glossario.",
   "website_url": "https://meshcore-ita.github.io/"
 }

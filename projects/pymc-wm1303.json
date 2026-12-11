@@ -2,5 +2,6 @@
   "name": "pyMC WM1303",
   "category": "Libraries and SDKs",
   "description": "Multi-channel LoRa bridge turning an SX1302/SX1303 concentrator into a MeshCore gateway.",
+  "description_it": "Bridge LoRa multicanale che trasforma un concentratore SX1302/SX1303 in un gateway MeshCore.",
   "repo_url": "https://github.com/HansvanMeer/pyMC_WM1303"
 }

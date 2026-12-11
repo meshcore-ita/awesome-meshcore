@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Free open alternative to MeshOS firmware for the LilyGo T-Deck.",
+  "description_it": "Alternativa libera e aperta al firmware MeshOS per LilyGo T-Deck.",
   "repo_url": "https://github.com/meshdeck-os/meshdeck"
 }

@@ -2,5 +2,6 @@
   "name": "MeshCore Email Gateway",
   "category": "Integrations and Bots",
   "description": "Bidirectional SMTP/IMAP gateway with a management API.",
+  "description_it": "Gateway SMTP/IMAP bidirezionale con API di gestione.",
   "repo_url": "https://github.com/MGJ520/MeshCore-Email-Gateway"
 }

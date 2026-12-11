@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Region coverage derived from neighbour observations uploaded by KiekR users.",
+  "description_it": "Copertura delle regioni ricavata dalle osservazioni dei vicini caricate dagli utenti KiekR.",
   "website_url": "https://map.kiekr.app/"
 }

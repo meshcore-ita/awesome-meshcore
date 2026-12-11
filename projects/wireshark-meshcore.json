@@ -2,5 +2,6 @@
   "name": "wireshark-meshcore",
   "category": "Packet Analysis",
   "description": "Wireshark dissector and pcapng converter.",
+  "description_it": "Dissector per Wireshark e convertitore pcapng.",
   "repo_url": "https://github.com/aaronb/wireshark-meshcore"
 }

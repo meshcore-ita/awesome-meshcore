@@ -2,5 +2,6 @@
   "name": "Firmware repository",
   "category": "Official Resources",
   "description": "MIT licensed firmware.",
+  "description_it": "Firmware con licenza MIT.",
   "repo_url": "https://github.com/meshcore-dev/MeshCore"
 }

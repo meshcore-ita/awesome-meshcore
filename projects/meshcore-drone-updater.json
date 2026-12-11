@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Raspberry Pi service for drive-by or drone-assisted DFU updates of unreachable nodes.",
+  "description_it": "Servizio per Raspberry Pi per aggiornamenti DFU di nodi irraggiungibili, passando in auto o con l'aiuto di un drone.",
   "repo_url": "https://github.com/lucidnx/meshcore-drone-updater"
 }

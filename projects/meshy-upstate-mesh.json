@@ -2,5 +2,6 @@
   "name": "Meshy (Upstate Mesh)",
   "category": "Integrations and Bots",
   "description": "Scheduled bot for beaconing, weather forecasts and Home Assistant sensor reports.",
+  "description_it": "Bot programmato per beacon, previsioni meteo e report dei sensori di Home Assistant.",
   "repo_url": "https://github.com/Upstate-Mesh/meshy"
 }

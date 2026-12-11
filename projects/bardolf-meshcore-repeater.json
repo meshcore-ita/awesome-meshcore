@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "DIY Builds",
   "description": "Solar repeater with FreeCAD enclosure, STL files and full BOM.",
+  "description_it": "Repeater solare con case in FreeCAD, file STL e BOM completa.",
   "repo_url": "https://github.com/bardolf/meshcore-repeater"
 }

@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Other Platforms",
   "description": "Road-event reporting over signed Nostr events with MeshCore as transport.",
+  "description_it": "Segnalazione di eventi stradali tramite eventi Nostr firmati, con MeshCore come trasporto.",
   "repo_url": "https://github.com/jooray/roadstr"
 }

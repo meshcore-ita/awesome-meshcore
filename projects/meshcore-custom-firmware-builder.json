@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Web builder for custom images on ESP32 boards.",
+  "description_it": "Builder web per immagini personalizzate su schede ESP32.",
   "repo_url": "https://github.com/christian45410/meshcore-cfw-builder"
 }

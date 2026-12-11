@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Node connectivity, packet analysis and mesh health metrics.",
+  "description_it": "Connettività dei nodi, analisi dei pacchetti e metriche sullo stato della mesh.",
   "website_url": "https://analyzer.letsmesh.net/"
 }

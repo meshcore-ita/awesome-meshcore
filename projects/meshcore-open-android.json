@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Android builds of the open-source Flutter client listed under Cross-Platform.",
+  "description_it": "Build Android del client open source in Flutter elencato in Multipiattaforma.",
   "website_url": "https://github.com/zjs81/meshcore-open/releases"
 }

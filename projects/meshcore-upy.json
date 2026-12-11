@@ -2,5 +2,6 @@
   "name": "meshcore_upy",
   "category": "Libraries and SDKs",
   "description": "MicroPython bindings.",
+  "description_it": "Binding per MicroPython.",
   "repo_url": "https://github.com/fdlamotte/meshcore_upy"
 }

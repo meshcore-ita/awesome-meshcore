@@ -2,5 +2,6 @@
   "name": "openHop Repeater",
   "category": "Integrations and Bots",
   "description": "Python repeater daemon for Pi-class and embedded Linux hardware.",
+  "description_it": "Daemon repeater in Python per hardware di classe Pi e Linux embedded.",
   "repo_url": "https://github.com/openhop-dev/openhop_repeater"
 }

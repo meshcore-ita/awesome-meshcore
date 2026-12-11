@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Czech instance with live packet visualisation, node tracking and route analysis.",
+  "description_it": "Istanza ceca con visualizzazione dei pacchetti in tempo reale, tracciamento dei nodi e analisi dei percorsi.",
   "website_url": "https://analyzer.meshcore.cz/"
 }

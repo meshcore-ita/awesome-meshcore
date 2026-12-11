@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Leaderboard and analytics for repeaters and routes, mainly in the UK.",
+  "description_it": "Classifiche e statistiche per repeater e percorsi, principalmente nel Regno Unito.",
   "website_url": "https://meshrank.net/"
 }

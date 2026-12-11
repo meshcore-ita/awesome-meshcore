@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Dual-boot MeshCore/Meshtastic firmware for the CrowPanel ESP32-P4 touch device.",
+  "description_it": "Firmware dual-boot MeshCore/Meshtastic per il dispositivo touch CrowPanel ESP32-P4.",
   "repo_url": "https://github.com/kgiannadakis/CrowPanel-DHE04005D"
 }

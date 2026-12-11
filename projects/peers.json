@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Privacy-focused Android messenger routing over Logos, MeshCore and Bluetooth mesh.",
+  "description_it": "Messenger Android orientato alla privacy con instradamento su Logos, MeshCore e mesh Bluetooth.",
   "repo_url": "https://github.com/xAlisher/peers"
 }

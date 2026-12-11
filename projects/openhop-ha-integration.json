@@ -2,5 +2,6 @@
   "name": "openHop HA Integration",
   "category": "Integrations and Bots",
   "description": "Home Assistant integration for openHop Repeater with telemetry and control entities.",
+  "description_it": "Integrazione Home Assistant per openHop Repeater con entità di telemetria e controllo.",
   "repo_url": "https://github.com/openhop-dev/openHop-HA-Integration"
 }

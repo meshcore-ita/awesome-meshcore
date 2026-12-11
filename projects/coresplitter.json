@@ -2,5 +2,6 @@
   "name": "coresplitter",
   "category": "Utilities",
   "description": "Client multiplexer with SQLite cache sharing one companion radio among multiple TCP clients.",
+  "description_it": "Multiplexer di client con cache SQLite che condivide una radio companion tra più client TCP.",
   "repo_url": "https://github.com/ogarcia/coresplitter"
 }

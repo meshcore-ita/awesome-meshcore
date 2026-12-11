@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "BLE companion firmware for small e-paper devices with configurable applets.",
+  "description_it": "Firmware companion BLE per piccoli dispositivi e-paper con applet configurabili.",
   "repo_url": "https://codeberg.org/todd-herbert/InkCore"
 }

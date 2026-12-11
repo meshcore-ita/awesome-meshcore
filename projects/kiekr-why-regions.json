@@ -2,5 +2,6 @@
   "name": "KiekR: Why regions?",
   "category": "Guides and Learning",
   "description": "Plain-language explanation of why MeshCore needs regions, from duty-cycle limits to network scalability.",
+  "description_it": "Spiegazione in parole semplici del perché MeshCore ha bisogno delle regioni, dai limiti di duty cycle alla scalabilità della rete.",
   "website_url": "https://kiekr.app/why-regions"
 }

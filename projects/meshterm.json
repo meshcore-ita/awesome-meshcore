@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Terminal",
   "description": "Cross-platform TUI client over USB, BLE or TCP with maps, traceroute and message path views.",
+  "description_it": "Client TUI multipiattaforma via USB, BLE o TCP con mappe, traceroute e visualizzazione dei percorsi dei messaggi.",
   "website_url": "https://meshterm.net/"
 }

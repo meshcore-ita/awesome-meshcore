@@ -2,5 +2,6 @@
   "name": "MeshCore Web Flasher",
   "category": "Official Resources",
   "description": "Official browser-based firmware flasher for supported devices.",
+  "description_it": "Flasher firmware ufficiale via browser per i dispositivi supportati.",
   "website_url": "https://flasher.meshcore.io/"
 }

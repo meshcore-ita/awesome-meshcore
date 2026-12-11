@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Directory of public collectors, reporters and analyzers.",
+  "description_it": "Elenco di collector, reporter e analizzatori pubblici.",
   "website_url": "https://meshcore.observer"
 }

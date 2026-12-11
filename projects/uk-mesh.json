@@ -2,5 +2,6 @@
   "name": "UK Mesh",
   "category": "Self-Hosted Dashboards",
   "description": "Real-time analytics platform with observer ingestion, coverage and packet views.",
+  "description_it": "Piattaforma di analisi in tempo reale con acquisizione dagli observer, copertura e viste dei pacchetti.",
   "repo_url": "https://github.com/gadgethd/ukmesh"
 }

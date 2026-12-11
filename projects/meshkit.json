@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "RF Planning",
   "description": "Browser site planner with terrain LOS, Fresnel analysis and BLE radio tools.",
+  "description_it": "Pianificatore di siti nel browser con LOS sul terreno, analisi di Fresnel e strumenti radio BLE.",
   "website_url": "https://meshkit.app/"
 }

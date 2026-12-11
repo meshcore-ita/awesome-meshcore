@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "Supported Devices",
   "description": "Per-device matrix of which MeshCore firmware builds are available.",
+  "description_it": "Matrice per dispositivo delle build del firmware MeshCore disponibili.",
   "website_url": "https://mesh-sn.de/en/devices/matrix"
 }

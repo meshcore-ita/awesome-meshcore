@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Electron desktop client for MeshCore, Meshtastic and Reticulum.",
+  "description_it": "Client desktop Electron per MeshCore, Meshtastic e Reticulum.",
   "repo_url": "https://github.com/Colorado-Mesh/mesh-client"
 }

@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "Desktop client for MeshCore and Meshtastic with telemetry views.",
+  "description_it": "Client desktop per MeshCore e Meshtastic con viste di telemetria.",
   "repo_url": "https://github.com/smikme/meshapp"
 }

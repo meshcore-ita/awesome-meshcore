@@ -38,4 +38,6 @@ jobs:
         run: uv run --locked scripts/build_catalog.py
 
       - name: Check JavaScript syntax
-        run: node --check dist/catalog.js
+        run: |
+          node --check dist/catalog.js
+          node --check dist/i18n.js

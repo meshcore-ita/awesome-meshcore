@@ -2,5 +2,6 @@
   "name": "MeshCore Regions catalog",
   "category": "Utilities",
   "description": "Community-editable JSON catalog of region codes used worldwide.",
+  "description_it": "Catalogo JSON, modificabile dalla community, dei codici regione usati nel mondo.",
   "repo_url": "https://github.com/marcelverdult/meshcore-regions"
 }

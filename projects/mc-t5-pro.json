@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Firmware fork for the LilyGo T5 ePaper S3 Pro.",
+  "description_it": "Fork del firmware per LilyGo T5 ePaper S3 Pro.",
   "repo_url": "https://github.com/dz0ny/meshcore-t5-epaper-s3-pro"
 }

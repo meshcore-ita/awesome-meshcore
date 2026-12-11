@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Port of Meck to the ESP32-P4 based LilyGo T-Display P4.",
+  "description_it": "Port di Meck per LilyGo T-Display P4 basato su ESP32-P4.",
   "repo_url": "https://github.com/pelgraine/Meck-P4"
 }

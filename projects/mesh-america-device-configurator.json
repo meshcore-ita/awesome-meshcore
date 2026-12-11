@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Flashing and Updating",
   "description": "Browser flasher and configurator over Web Serial.",
+  "description_it": "Flasher e configuratore da browser tramite Web Serial.",
   "website_url": "https://meshamerica.com/device-configurator/"
 }

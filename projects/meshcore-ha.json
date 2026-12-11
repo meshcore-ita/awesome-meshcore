@@ -2,5 +2,6 @@
   "name": "meshcore-ha",
   "category": "Integrations and Bots",
   "description": "Official Home Assistant integration, installable via HACS.",
+  "description_it": "Integrazione ufficiale per Home Assistant, installabile tramite HACS.",
   "repo_url": "https://github.com/meshcore-dev/meshcore-ha"
 }

@@ -3,5 +3,6 @@
   "category": "Communities",
   "subcategory": "Italy",
   "description": "Brescia group with Italian guides for flashing and configuring MeshCore repeaters; also covers Meshtastic and LoRa APRS.",
+  "description_it": "Gruppo bresciano con guide in italiano per il flashing e la configurazione dei repeater MeshCore; copre anche Meshtastic e LoRa APRS.",
   "website_url": "https://www.lorabrescia.it/"
 }

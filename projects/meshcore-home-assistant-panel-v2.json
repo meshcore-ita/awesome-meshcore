@@ -2,5 +2,6 @@
   "name": "MeshCore Home Assistant Panel v2",
   "category": "Integrations and Bots",
   "description": "Dashboard with interactive maps, heatmaps and playback recording for the mesh.",
+  "description_it": "Dashboard con mappe interattive, heatmap e registrazione con riproduzione per la mesh.",
   "repo_url": "https://github.com/d3sbo/MeshCore-Home-Assistant-Panel-v2"
 }

@@ -44,6 +44,11 @@
           "type": "string",
           "minLength": 1
         },
+        "description_it": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Italian translation of the description, shown when the catalog is in Italian. Machine translations are fine; the English description stays the reference."
+        },
         "closed_source": {
           "const": true,
           "description": "Set only for proprietary projects; omit for open source."

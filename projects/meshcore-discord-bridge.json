@@ -2,5 +2,6 @@
   "name": "MeshCore Discord Bridge",
   "category": "Integrations and Bots",
   "description": "Bidirectional Discord bridge with multi-channel routing and flood protection.",
+  "description_it": "Bridge Discord bidirezionale con instradamento multicanale e protezione dal flood.",
   "repo_url": "https://github.com/Hude06/MeshCoreDiscordBridge"
 }

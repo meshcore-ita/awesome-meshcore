@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Dutch fork focused on smarter repeaters for larger, busier meshes.",
+  "description_it": "Fork olandese incentrato su repeater più intelligenti per mesh più grandi e trafficate.",
   "repo_url": "https://github.com/MichTronics/MeshCoreNG"
 }

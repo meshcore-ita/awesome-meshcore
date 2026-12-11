@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "Pre-built Devices",
   "description": "Handheld with GPS, OLED display and battery.",
+  "description_it": "Dispositivo portatile con GPS, display OLED e batteria.",
   "website_url": "https://www.seeedstudio.com/Wio-Tracker-L1-Pro-for-Meshcore-p-6717.html"
 }

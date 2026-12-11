@@ -3,5 +3,6 @@
   "category": "Firmware and Flashing",
   "subcategory": "Forks and Custom Firmware",
   "description": "Portable T-Deck toolbox with an application-oriented standalone interface.",
+  "description_it": "Toolbox portatile per T-Deck con interfaccia standalone orientata alle applicazioni.",
   "repo_url": "https://github.com/Robert-Proaps/BlackJackOS-BJOS-"
 }

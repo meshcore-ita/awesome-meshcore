@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Desktop",
   "description": "IRC-style desktop client with multiple nodes, bots, addons and a firmware builder.",
+  "description_it": "Client desktop in stile IRC con più nodi, bot, addon e un firmware builder.",
   "repo_url": "https://github.com/bclml/mcIRC"
 }

@@ -1,3 +1,5 @@
+import { description, fill, label, lang, t } from "./i18n.js";
+
 const form = document.querySelector("#filters");
 const fields = [...form.querySelectorAll("input, select")];
 const [search, category, subcategory, sort] = fields;
@@ -9,14 +11,45 @@ preview.addEventListener("click", event => {
 const status = document.querySelector("#status");
 const results = document.querySelector("#results");
 const starNote = document.querySelector("#star-note");
-const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
-const numberFormat = new Intl.NumberFormat("en");
-const activityLabels = {
-  active: "Updated in the last 30 days.",
-  quiet: "Last updated 31–90 days ago.",
-  dormant: "Last updated more than 90 days ago.",
-  archived: "This repository is archived.",
-};
+const collator = new Intl.Collator(lang, { sensitivity: "base", numeric: true });
+const numberFormat = new Intl.NumberFormat(lang);
+const activityLabels = Object.fromEntries(
+  ["active", "quiet", "dormant", "archived"].map(state => [state, t(`${state}Activity`)]),
+);
+
+function translatePage() {
+  document.documentElement.lang = lang;
+  const $ = selector => document.querySelector(selector);
+  const [itaLink, sourceLink] = $("#footer").querySelectorAll("a");
+  fill($("#lede"), "lede", { link: $("#lede a") });
+  fill($("#footer"), "footer", { ita: itaLink, source: sourceLink });
+  sourceLink.textContent = t("source");
+  fill(starNote, "starNote", { code: starNote.querySelector("code") });
+  $("#contribute").textContent = t("contribute");
+  search.placeholder = t("searchPlaceholder");
+  search.setAttribute("aria-label", t("searchLabel"));
+  $("#category-label").textContent = t("category");
+  $("#subcategory-label").textContent = t("group");
+  $("#sort-label").textContent = t("sortBy");
+  category.options[0].text = t("all");
+  sort.options[0].text = t("stars");
+  sort.options[1].text = t("name");
+  status.textContent = t("loading");
+  $("#stats").setAttribute("aria-label", t("summary"));
+  preview.querySelector("button").setAttribute("aria-label", t("closePreview"));
+  const note = $("#translated-note");
+  note.textContent = t("translated");
+  note.hidden = !note.textContent;
+  const toggle = $("#language");
+  const other = lang === "it" ? "en" : "it";
+  const url = new URL(location.href);
+  url.searchParams.set("lang", other);
+  toggle.href = url;
+  toggle.hreflang = other;
+  toggle.lang = other;
+  toggle.textContent = t("switchLanguage");
+  toggle.title = t("switchLanguageTitle");
+}
 
 function element(type, className, text) {
   const node = document.createElement(type);
@@ -33,8 +66,8 @@ const linkIcons = {
 function projectLink(url, label) {
   const anchor = element("a", "project-link");
   anchor.href = url;
-  anchor.title = label;
-  anchor.setAttribute("aria-label", label);
+  anchor.title = label === "Repository" ? t("repository") : label === "Website" ? t("website") : label;
+  anchor.setAttribute("aria-label", anchor.title);
   if (label === "GitHub" || label === "GitLab") {
     const icon = element("span", `brand-icon ${label.toLowerCase()}`);
     icon.setAttribute("aria-hidden", "true");
@@ -76,30 +109,30 @@ function card(project) {
   heading.append(link);
   const title = element("div");
   const categoryLabel = element("div", "category");
-  categoryLabel.append(project.subcategory ? `${project.category} · ${project.subcategory}` : project.category);
+  categoryLabel.append(project.subcategory ? `${label(project.category)} · ${label(project.subcategory)}` : label(project.category));
   const footer = element("div", "metadata");
   if (Object.hasOwn(activityLabels, project.activity)) {
-    const label = activityLabels[project.activity];
+    const activity = activityLabels[project.activity];
     const dot = element("span", `activity-dot ${project.activity}`);
-    dot.dataset.tooltip = label;
+    dot.dataset.tooltip = activity;
     dot.setAttribute("role", "img");
     dot.tabIndex = 0;
-    dot.setAttribute("aria-label", label);
+    dot.setAttribute("aria-label", activity);
     footer.append(dot);
   }
   if (project.closed_source) {
-    const badge = element("span", "closed-source", "Closed source");
-    badge.title = "Proprietary: source code is not published.";
+    const badge = element("span", "closed-source", t("closedSource"));
+    badge.title = t("closedSourceTitle");
     heading.append(" ", badge);
   }
   title.append(heading, categoryLabel);
   if (Number.isInteger(project.stars)) {
     const count = numberFormat.format(project.stars);
     const stars = element("div", "stars");
-    stars.title = `${count} GitHub stars`;
+    stars.title = t("starsTitle", { count });
     const icon = element("span", "star-icon");
     icon.setAttribute("role", "img");
-    icon.setAttribute("aria-label", "GitHub stars:");
+    icon.setAttribute("aria-label", t("starsLabel"));
     stars.append(icon, count);
     footer.append(stars);
   }
@@ -107,16 +140,16 @@ function card(project) {
   const links = element("div", "project-links");
   if (project.repo_url) {
     const host = new URL(project.repo_url).hostname.toLowerCase();
-    const label = host === "github.com" ? "GitHub" : host === "gitlab.com" ? "GitLab" : "Repository";
-    links.append(projectLink(project.repo_url, label));
+    const kind = host === "github.com" ? "GitHub" : host === "gitlab.com" ? "GitLab" : "Repository";
+    links.append(projectLink(project.repo_url, kind));
   }
   if (project.website_url) links.append(projectLink(project.website_url, "Website"));
   identity.append(links);
-  article.append(identity, element("p", "description", project.description), footer);
+  article.append(identity, element("p", "description", description(project)), footer);
   if (project.screenshot) {
     const button = element("button", "thumbnail");
     button.type = "button";
-    button.title = `Preview ${project.name}`;
+    button.title = t("preview", { name: project.name });
     button.setAttribute("aria-label", button.title);
     button.setAttribute("aria-haspopup", "dialog");
     const screenshot = element("img", "screenshot");
@@ -131,7 +164,7 @@ function card(project) {
       const image = preview.querySelector("img");
       image.referrerPolicy = "no-referrer";
       image.src = project.screenshot;
-      image.alt = `${project.name} screenshot`;
+      image.alt = t("screenshot", { name: project.name });
       preview.showModal();
     });
     footer.append(button);
@@ -147,24 +180,26 @@ async function start() {
   const countries = (subcategories.Communities ?? []).filter(name => name !== "Virtual" && name !== "Europe");
   const openSource = projects.filter(project => !project.closed_source).length;
   document.querySelector("#stats").replaceChildren(...[
-    [projects.length, "Projects"],
-    [categories.length, "Categories"],
-    [countries.length, "Countries"],
-    [`${Math.round(openSource / projects.length * 100)}%`, "Open source"],
+    [projects.length, t("projectsStat")],
+    [categories.length, t("categoriesStat")],
+    [countries.length, t("countriesStat")],
+    [`${Math.round(openSource / projects.length * 100)}%`, t("openSourceStat")],
   ].map(([value, label]) => {
     const stat = element("div", "stat");
     stat.append(element("b", "", typeof value === "number" ? numberFormat.format(value) : value), element("span", "", label));
     return stat;
   }));
   for (const name of categories) {
-    category.add(new Option(name, name));
+    category.add(new Option(label(name), name));
   }
   const defaults = new Map(fields.map(field => [field, field.value]));
   const cards = new Map();
   function fillSubcategories() {
     const names = subcategories[category.value] ?? [];
     const selected = subcategory.value;
-    subcategory.replaceChildren(new Option("All", ""), ...names.map(name => new Option(name, name)));
+    subcategory.replaceChildren(new Option(t("allGroups"), ""), ...names
+      .map(name => new Option(label(name), name))
+      .sort((a, b) => collator.compare(a.text, b.text)));
     subcategory.value = names.includes(selected) ? selected : "";
     subcategoryField.hidden = names.length === 0;
   }
@@ -175,7 +210,8 @@ async function start() {
     const matches = projects.filter(project => {
       if (category.value && project.category !== category.value) return false;
       if (subcategory.value && project.subcategory !== subcategory.value) return false;
-      const text = `${project.name} ${project.subcategory ?? ""} ${project.description}`.toLowerCase();
+      const groups = project.subcategory ? `${project.subcategory} ${label(project.subcategory)}` : "";
+      const text = `${project.name} ${groups} ${project.description} ${description(project)}`.toLowerCase();
       return words.every(word => text.includes(word));
     });
     matches.sort((a, b) => {
@@ -190,8 +226,8 @@ async function start() {
       return cards.get(project);
     }));
     status.textContent = matches.length
-      ? `${matches.length} of ${projects.length} projects`
-      : "No projects match. Try a different search or filter.";
+      ? t("status", { count: numberFormat.format(matches.length), total: numberFormat.format(projects.length) })
+      : t("noMatch");
   }
 
   function restore() {
@@ -225,7 +261,8 @@ async function start() {
   restore();
 }
 
+translatePage();
 start().catch(error => {
-  status.textContent = "Could not load the catalog. Build it and serve the dist directory over HTTP.";
+  status.textContent = t("loadError");
   console.error(error);
 });

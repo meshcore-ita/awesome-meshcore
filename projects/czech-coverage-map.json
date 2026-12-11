@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "Czech coverage with terrain-aware planning.",
+  "description_it": "Copertura ceca con pianificazione basata sul terreno.",
   "website_url": "https://pokryti.meshcore.cz/"
 }

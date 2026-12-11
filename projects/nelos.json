@@ -3,6 +3,7 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Android and iOS app for group messaging and tracking people, pets and belongings, with downloadable offline maps.",
+  "description_it": "App Android e iOS per messaggi di gruppo e localizzazione di persone, animali e oggetti, con mappe offline scaricabili.",
   "website_url": "https://nelos.app/",
   "closed_source": true
 }

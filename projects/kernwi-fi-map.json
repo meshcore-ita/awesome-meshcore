@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Maps",
   "description": "South Australian repeater and observer network.",
+  "description_it": "Rete di repeater e observer dell'Australia Meridionale.",
   "website_url": "https://meshcore.kernwifi.com.au/map"
 }

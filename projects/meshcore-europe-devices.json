@@ -3,5 +3,6 @@
   "category": "Hardware",
   "subcategory": "Supported Devices",
   "description": "Multilingual device directory with setup guides.",
+  "description_it": "Elenco multilingue dei dispositivi con guide di configurazione.",
   "website_url": "https://meshcoreeurope.org/en/devices/"
 }

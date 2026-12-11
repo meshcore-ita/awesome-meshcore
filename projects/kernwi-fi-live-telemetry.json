@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "South Australian live activity feed.",
+  "description_it": "Feed dell'attività in tempo reale dell'Australia Meridionale.",
   "website_url": "https://meshcore.kernwifi.com.au/live"
 }

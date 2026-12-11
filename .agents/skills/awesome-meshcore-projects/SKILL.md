@@ -12,6 +12,7 @@ For each project:
 - Pages fetches stars and activity from GitHub `repo_url` values. The default local build skips this step. Missing metadata is not displayed.
 - Choose a schema-defined `category`. Reuse an existing `subcategory` (platform, firmware type, hardware type, map type, or country for communities) listed in the contribution guide.
 - Set `"closed_source": true` only for proprietary projects.
+- Add `description_it`, an Italian translation of `description` (machine translation is fine; keep product and protocol names and common English terms like repeater, firmware, client, BLE, MQTT). When a `description` changes, update `description_it` too. New Italian group names (for example a new country) go in `labelsIt` in `site/i18n.js`.
 - `icon` and `screenshot` are optional and must be HTTPS URLs. Prefer a stable repository-hosted square logo for `icon` and a still image showing the project in use for `screenshot`.
 - Keep descriptions concise, ending with a period, and preserve existing style.
 

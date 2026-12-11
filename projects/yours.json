@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Android encrypted messaging client for LunarCore firmware with onion routing experiments.",
+  "description_it": "Client Android di messaggistica cifrata per il firmware LunarCore, con esperimenti di onion routing.",
   "repo_url": "https://github.com/STCisGOOD/yours-x-lunarcore"
 }

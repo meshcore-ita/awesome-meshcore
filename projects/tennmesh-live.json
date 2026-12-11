@@ -3,5 +3,6 @@
   "category": "Maps and Diagnostics",
   "subcategory": "Diagnostics and Dashboards",
   "description": "Tennessee telemetry with RF link analysis and routing loop detection.",
+  "description_it": "Telemetria del Tennessee con analisi dei collegamenti RF e rilevamento dei loop di routing.",
   "website_url": "https://live.tennmesh.com/"
 }

@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Cross-Platform",
   "description": "Cross-platform client with direct and channel chat.",
+  "description_it": "Client multipiattaforma con chat diretta e di canale.",
   "repo_url": "https://github.com/OffbandMesh/meshcore-client"
 }

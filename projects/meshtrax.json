@@ -3,5 +3,6 @@
   "category": "Clients",
   "subcategory": "Android",
   "description": "Flutter Android client with mapping and messaging.",
+  "description_it": "Client Android in Flutter con mappe e messaggistica.",
   "repo_url": "https://github.com/venamartin/meshtrax"
 }

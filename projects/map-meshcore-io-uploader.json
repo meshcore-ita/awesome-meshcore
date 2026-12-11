@@ -2,5 +2,6 @@
   "name": "map.meshcore.io uploader",
   "category": "Integrations and Bots",
   "description": "Uploads every repeater and room server a companion hears to the public map.",
+  "description_it": "Carica sulla mappa pubblica ogni repeater e room server ricevuto da un companion.",
   "repo_url": "https://github.com/recrof/map.meshcore.io-uploader"
 }
