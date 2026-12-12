@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-proxy (TonyHoyle)",
+  "category": "Utilities",
+  "description": "Shares one USB or BLE companion radio with many TCP and WebSocket clients, giving each client its own copy of received messages.",
+  "description_it": "Condivide una radio companion USB o BLE con più client TCP e WebSocket, dando a ogni client la propria copia dei messaggi ricevuti.",
+  "repo_url": "https://github.com/TonyHoyle/meshcore-proxy"
+}
