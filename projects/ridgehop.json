@@ -1,0 +1,8 @@
+{
+  "name": "ridgehop",
+  "category": "Maps and Diagnostics",
+  "subcategory": "RF Planning",
+  "description": "Checks whether a LoRa link between two points works over real terrain (Copernicus 30 m, ITM/Longley-Rice) and suggests repeater sites, as a CLI, Python library and MCP server.",
+  "description_it": "Verifica se un collegamento LoRa tra due punti funziona sul terreno reale (Copernicus 30 m, ITM/Longley-Rice) e suggerisce siti per i ripetitori, come CLI, libreria Python e server MCP.",
+  "repo_url": "https://github.com/Joaquincuevas/ridgehop"
+}
