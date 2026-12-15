@@ -1,0 +1,8 @@
+{
+  "name": "Mesh Portal México (MXMSH.NET)",
+  "category": "Communities",
+  "subcategory": "Mexico",
+  "description": "Mexican LoRa mesh community portal for Meshtastic and MeshCore: live map, metrics, radio settings and join guide.",
+  "description_it": "Portale della community mesh LoRa del Messico per Meshtastic e MeshCore: mappa in tempo reale, metriche, parametri radio e guida per unirsi.",
+  "website_url": "https://mxmsh.net"
+}
