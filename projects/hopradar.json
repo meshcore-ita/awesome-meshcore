@@ -1,8 +1,0 @@
-{
-  "name": "HopRadar",
-  "category": "Maps and Diagnostics",
-  "subcategory": "Maps",
-  "description": "Browser live map and analyzer for your own node over BLE or USB, with hop traces and SNR.",
-  "description_it": "Mappa live e analizzatore nel browser per il proprio nodo via BLE o USB, con tracce degli hop e SNR.",
-  "website_url": "https://hopradar.net/"
-}
