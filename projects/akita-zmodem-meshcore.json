@@ -3,5 +3,5 @@
   "category": "Integrations and Bots",
   "description": "Lightweight ZMODEM-style file transfer protocol over the MeshCore companion client.",
   "description_it": "Protocollo leggero di trasferimento file in stile ZMODEM tramite il client companion MeshCore.",
-  "repo_url": "https://github.com/AkitaEngineering/Akita-Zmodem-MeshCore"
+  "repo_url": "https://github.com/oilcrest/Akita-Zmodem-MeshCore"
 }
