@@ -15,4 +15,6 @@ exclude = [
   "^https://www\\.facebook\\.com",
   "^https://discord\\.gg",
   "^https://t\\.me",
+  # Local preview server from the contributor docs.
+  "^http://(127\\.0\\.0\\.1|localhost)(:\\d+)?/",
 ]
