@@ -1,0 +1,10 @@
+{
+  "name": "MeshSpamTracker",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Receive-only firmware for Heltec V3, V4, T114 and Wio Tracker L1 that helps communities locate where spam and bot messages are transmitted from.",
+  "description_it": "Firmware di sola ricezione per Heltec V3, V4, T114 e Wio Tracker L1 che aiuta le community a localizzare da dove vengono trasmessi spam e messaggi di bot.",
+  "repo_url": "https://github.com/mstpg4k/meshspamtracker",
+  "website_url": "https://meshspamtracker.org",
+  "icon": "https://meshspamtracker.org/img/icon-512.png"
+}
