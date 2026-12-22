@@ -1,0 +1,9 @@
+{
+  "name": "Waev",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Diagnostics and Dashboards",
+  "description": "Live map and packet view built from what volunteer observers hear, showing the evidence behind each radio link.",
+  "description_it": "Mappa in tempo reale e vista dei pacchetti basate su ciò che ascoltano gli observer volontari, con le prove alla base di ogni collegamento radio.",
+  "closed_source": true,
+  "website_url": "https://waev.app/"
+}
