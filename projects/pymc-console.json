@@ -1,7 +1,8 @@
 {
-  "name": "pyMC Console",
+  "name": "waev:outpost",
   "category": "Self-Hosted Dashboards",
-  "description": "Web dashboard for openHop Repeater with RF statistics and terrain mapping.",
-  "description_it": "Dashboard web per openHop Repeater con statistiche RF e mappatura del terreno.",
-  "repo_url": "https://github.com/Treehouse-00/pymc_console-dist"
+  "description": "Web console for openHop Repeater showing live traffic, packet paths on a map and airtime by packet type.",
+  "description_it": "Console web per openHop Repeater con traffico in tempo reale, percorsi dei pacchetti sulla mappa e airtime per tipo di pacchetto.",
+  "closed_source": true,
+  "repo_url": "https://github.com/Treehouse-00/waev-outpost-plugin"
 }
