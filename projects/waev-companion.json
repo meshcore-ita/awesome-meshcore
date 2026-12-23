@@ -1,0 +1,9 @@
+{
+  "name": "Waev Companion",
+  "category": "Clients",
+  "subcategory": "Web",
+  "description": "Web client served by your openHop Repeater, with chat, a mesh map and radio settings.",
+  "description_it": "Client web servito dal tuo openHop Repeater, con chat, mappa della mesh e impostazioni della radio.",
+  "closed_source": true,
+  "repo_url": "https://github.com/Treehouse-00/waev-companion"
+}
