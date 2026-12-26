@@ -1,0 +1,8 @@
+{
+  "name": "MeshSonar firmware",
+  "category": "Firmware and Flashing",
+  "subcategory": "Forks and Custom Firmware",
+  "description": "Touchscreen MeshCore firmware for the Heltec V4 and V4-R8 with Expansion Kit: chats, offline map and drives without a phone.",
+  "repo_url": "https://github.com/Innovatex-AI/meshsonar-firmware",
+  "website_url": "https://meshsonar.com/firmware/"
+}
