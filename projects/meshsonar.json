@@ -1,0 +1,8 @@
+{
+  "name": "MeshSonar",
+  "category": "Clients",
+  "subcategory": "Cross-Platform",
+  "description": "Free, open-source wardriving and companion app for iPhone and Android. Maps which repeaters hear you, on a coverage map for your region.",
+  "repo_url": "https://github.com/Innovatex-AI/meshsonar",
+  "website_url": "https://meshsonar.com/"
+}
