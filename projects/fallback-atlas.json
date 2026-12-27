@@ -1,0 +1,7 @@
+{
+  "name": "Fallback Atlas: Meshtastic vs MeshCore vs Reticulum",
+  "category": "Guides and Learning",
+  "description": "Side-by-side comparison of MeshCore, Meshtastic and Reticulum covering routing models, power draw and starter kits.",
+  "description_it": "Confronto fianco a fianco tra MeshCore, Meshtastic e Reticulum su modelli di routing, consumo energetico e kit iniziali.",
+  "website_url": "https://fallbackatlas.com/mesh-compare/"
+}
