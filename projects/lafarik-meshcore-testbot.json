@@ -1,0 +1,7 @@
+{
+  "name": "meshcore-testbot",
+  "category": "Integrations and Bots",
+  "description": "Python service for a USB companion radio that answers test messages in a channel with the route they took, plus a small web UI.",
+  "description_it": "Servizio Python per una radio companion USB che risponde ai messaggi di test in un canale con il percorso seguito, con una piccola interfaccia web.",
+  "repo_url": "https://github.com/Lafarik/meshcore-testbot"
+}
