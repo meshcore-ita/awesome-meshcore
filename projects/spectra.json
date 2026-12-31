@@ -3,5 +3,5 @@
   "category": "Integrations and Bots",
   "description": "Rust bridge from MeshCore or Meshtastic radios to the Veilid DHT.",
   "description_it": "Bridge in Rust dalle radio MeshCore o Meshtastic alla DHT di Veilid.",
-  "repo_url": "https://forge.hackers.town/Wrewdison/Spectra"
+  "website_url": "https://spectramesh.net/bridge"
 }
