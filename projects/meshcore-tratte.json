@@ -1,0 +1,9 @@
+{
+  "name": "MeshCore Tratte",
+  "category": "Maps and Diagnostics",
+  "subcategory": "Maps",
+  "description": "Web app that draws the repeater path of a received advert as a shareable map image, with a Python script that logs adverts from a companion radio. Repeater catalog covers Italy and nearby countries; interface in Italian.",
+  "description_it": "Web app che disegna il percorso di un advert ricevuto come immagine da condividere, con uno script Python che registra gli advert da una radio companion. Il catalogo dei repeater copre l'Italia e i paesi vicini.",
+  "repo_url": "https://github.com/PietroMezzaroba/meshcore-tratte",
+  "website_url": "https://pietromezzaroba.github.io/meshcore-tratte/"
+}

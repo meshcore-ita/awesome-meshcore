@@ -1,0 +1,9 @@
+{
+  "name": "MeshCore Tools (SA-Robotics)",
+  "category": "Maps and Diagnostics",
+  "subcategory": "RF Planning",
+  "description": "Browser coverage simulator and route planner using terrain, buildings and vegetation, which reuses active repeaters and suggests sites for new ones.",
+  "description_it": "Simulatore di copertura e pianificatore di percorsi nel browser che considera terreno, edifici e vegetazione, riusa i repeater attivi e suggerisce dove metterne di nuovi.",
+  "website_url": "https://meshcore.sa-robotics.com/",
+  "closed_source": true
+}
